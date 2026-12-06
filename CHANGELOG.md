@@ -1,0 +1,39 @@
+# Changelog
+
+## v0.1.0 - 2026-12-07
+
+The first version: the Jungfrau Region winter 2026/27 passes untangled.
+
+- **Who's coming.** One click per person (adult 20+, teen 16-19, kid 6-15,
+  little one 0-5), or a preset: solo, couple, family. A new person wants
+  what the one before wanted. Each person toggles what they want (ski,
+  sledge, winter hike, Jungfraujoch, other ski resorts) and their travel
+  card (Half Fare, GA, Swiss Travel Pass, Unlimited Summer Pass 2026), or
+  one card for everyone.
+- **How long and when.** 1-14 days or the whole season, low or high season,
+  a Saturday, residents with the Einheimischen-Ausweis, the advance sale
+  until 15 December.
+- **The bill.** Each person's cheapest way to do it all, line by line with
+  the reasons, the other ways and what they cost more, the small print and
+  the official page. A total for everyone, sticky at the bottom on a phone.
+  Under 6 are free; when no pass does someone's wishes, it says which.
+- **The engine** (`app/pricing`) knows the Skipass Jungfrau (½-30 days),
+  the Winter Hiking and Sledging Pass, the Unlimited Jungfrau Winter Pass,
+  the Jungfrau Travel Pass, the AlpsPass (season and annual), the residents'
+  Saisonabo, the Jungfraujoch Top Ticket and a plain Jungfraujoch ticket.
+  It buys a longer pass when that's cheaper (3 days of skiing unlock the
+  CHF 63 Top Ticket), compares season passes with day passes, and switches
+  an adult to a day ski pass on a Saturday when three kids then ski free.
+  Every price says how sure it is: confirmed, unconfirmed or an estimate (≈).
+- **Kung-fu moves.** What changing one thing saves: someone skips the
+  Jungfraujoch, nobody goes, buying in the advance sale, low season, a
+  Saturday, a Half Fare card.
+- **Share.** The party lives in the URL; **Share this deal** copies it (or
+  opens the phone's share sheet).
+- **Nine languages:** English, Deutsch, Français, Italiano, 한국어, 简体中文,
+  हिन्दी, العربية (right to left) and 日本語, picked from the browser, with
+  flags in the picker.
+- **1985.** Chrome title, neon, a striped sun sinking into a laser grid, TV
+  scanlines; still for people who prefer less motion.
+- **Tests:** 78 in Node for the engine, the URL and the translations, 11 in
+  the browser for the app.
