@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## v0.2.0 - 2026-12-07
+
 - **Online** at https://vast-ch.github.io/jungfrau-kung-fare/: every push
   to `main` tests, builds and publishes to GitHub Pages.
 - **Fixed:** typing a person's name no longer loses the focus after the
@@ -9,7 +11,8 @@
 - **Frontile controls:** the toggles, buttons, name field, language picker
   and the fold-out details are now [Frontile](https://frontile.dev)
   components, with the same neon look set once in the theme. Keyboard and
-  screen reader behaviour comes with them.
+  screen reader behaviour comes with them. Pressed toggles are a
+  see-through neon tint with a glow, never a solid block.
 
 ## v0.1.0 - 2026-12-07
 
