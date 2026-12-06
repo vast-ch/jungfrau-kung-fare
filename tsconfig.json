@@ -13,7 +13,8 @@
       "@embroider/core/virtual",
       "vite/client",
       "@glint/ember-tsc/types",
-      "node"
+      "node",
+      "vite-plugin-pwa/client"
     ]
   }
 }

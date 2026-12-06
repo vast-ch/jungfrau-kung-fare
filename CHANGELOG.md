@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+## v0.3.0 - 2026-12-07
+
+- **Install it as an app:** "Add to Home Screen" on a phone, or install it
+  from the browser on a computer. It opens full screen with its own icon
+  and works offline, on the mountain without signal.
+- **Always the latest prices:** when a new version is published, the app
+  gets it in the background and reloads itself. It looks for one when it
+  opens, and once a day when it's left open.
 - **Screenshots** in the README: three phones with a sample family.
   `pnpm screenshot` with no arguments makes them again.
 

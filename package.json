@@ -1,6 +1,6 @@
 {
   "name": "jungfrau-kung-fare",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "description": "Jungfrau Kung Fare: karate-chops the Jungfrau Region pass prices into one clear answer per person.",
   "repository": "github:vast-ch/jungfrau-kung-fare",
@@ -61,6 +61,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^24.19.4",
     "@types/qunit": "^2.19.14",
+    "@vite-pwa/assets-generator": "^2.0.0",
     "@warp-drive/core": "~5.9.1",
     "@warp-drive/ember": "~5.9.1",
     "@warp-drive/json-api": "~5.9.1",
@@ -95,7 +96,9 @@
     "testem": "^3.21.5",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.72.1",
-    "vite": "^8.3.6"
+    "vite": "^8.3.6",
+    "vite-plugin-pwa": "2.0.0",
+    "workbox-window": "^7.4.1"
   },
   "engines": {
     "node": ">= 24"

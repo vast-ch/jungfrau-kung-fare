@@ -89,6 +89,10 @@ native speaker check them before relying on them.
 - [Frontile](https://frontile.dev) 0.18 for the controls (toggles, buttons,
   input, select, accordion), themed in `frontile.config.mjs` (colours) and
   `app/theme.ts` (component styles)
+- [vite-plugin-pwa](https://vite-pwa-org.netlify.app) 2: installable,
+  offline, and self-updating (`registerType: 'autoUpdate'`); icons from
+  `public/pwa-icon.svg` via `pwa-assets.config.mjs`, the update check in
+  `app/pwa.ts`
 - [Tailwind CSS](https://tailwindcss.com) 4, configured in `app/styles/app.css`
 - [ember-intl](https://ember-intl.github.io/ember-intl/) 9, translations in
   `translations/<code>.json`
@@ -123,6 +127,12 @@ BASE_PATH=/jungfrau-kung-fare/ pnpm build
 mkdir -p /tmp/pages && cp -R dist /tmp/pages/jungfrau-kung-fare
 python3 -m http.server -d /tmp/pages   # http://localhost:8000/jungfrau-kung-fare/
 ```
+
+It's a PWA: a service worker precaches the app, so it works offline. A
+release reaches installed apps on its own: the new service worker takes
+over (`skipWaiting`, `clientsClaim`) and the page reloads. Browsers look
+for one on every start; `app/pwa.ts` also looks once a day and when the
+app comes back to the screen after a day.
 
 ## Project layout
 

@@ -59,6 +59,13 @@ the layout.
 
 ## Code
 
+- The PWA (vite-plugin-pwa) is set up in `vite.config.mjs`, registered
+  from `index.html` via `app/pwa.ts` (never from `app.ts`: the tests run
+  without a service worker). Keep `skipWaiting` and `clientsClaim` on:
+  without them a release waits until every tab is closed. Don't test
+  updates with `vite preview` (it serves the files it saw at start); use a
+  static server on a fresh `dist`.
+
 - Components are `.gts`, styled with Tailwind classes on the elements.
   `app/styles/app.css` is only the theme tokens, fonts, `@utility`s
   (chrome, glow, synth sun and grid, scanlines) and reduced motion.

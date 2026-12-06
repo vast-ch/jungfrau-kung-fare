@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- The app icon: the favicon without its rounded corners, so the phone
+       can cut its own shape (maskable) -->
+  <defs>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe600"/><stop offset=".5" stop-color="#ff7a18"/><stop offset="1" stop-color="#ff2bd6"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" fill="#0b0420"/>
+  <circle cx="32" cy="34" r="20" fill="url(#s)"/>
+  <rect x="10" y="38" width="44" height="3" fill="#0b0420"/>
+  <rect x="10" y="44" width="44" height="3" fill="#0b0420"/>
+  <rect x="10" y="50" width="44" height="4" fill="#0b0420"/>
+  <text x="32" y="33" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-weight="900" font-size="18" fill="#0b0420">CHF</text>
+</svg>
