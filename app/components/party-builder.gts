@@ -39,7 +39,9 @@ export default class PartyBuilder extends Component {
           {{#each this.party.people as |person index|}}
             <PersonEditor @person={{person}} @index={{index}} />
           {{else}}
-            <li class="rounded-xl border border-dashed border-white/20 p-6 text-center text-white/60 xl:col-span-2">
+            <li
+              class="rounded-xl border border-dashed border-white/20 p-6 text-center text-white/60 xl:col-span-2"
+            >
               {{t "party.empty"}}
             </li>
           {{/each}}
@@ -57,7 +59,9 @@ export default class PartyBuilder extends Component {
                 <span aria-hidden="true">+ {{icon age}}</span>
                 {{t (concat "age." age ".add")}}
               </span>
-              <span class="text-xs text-white/60">{{t (concat "age." age ".band")}}</span>
+              <span class="text-xs text-white/60">{{t
+                  (concat "age." age ".band")
+                }}</span>
             </button>
           {{/each}}
         </div>

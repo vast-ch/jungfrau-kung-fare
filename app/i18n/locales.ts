@@ -7,18 +7,20 @@ export interface Locale {
   /** The language's name, in itself. */
   name: string;
   dir: 'ltr' | 'rtl';
+  /** The flag of the country most of its speakers who visit come from. */
+  flag: string;
 }
 
 export const LOCALES: Locale[] = [
-  { code: 'en', name: 'English', dir: 'ltr' },
-  { code: 'de', name: 'Deutsch', dir: 'ltr' },
-  { code: 'fr', name: 'Français', dir: 'ltr' },
-  { code: 'it', name: 'Italiano', dir: 'ltr' },
-  { code: 'ko', name: '한국어', dir: 'ltr' },
-  { code: 'zh-cn', name: '简体中文', dir: 'ltr' },
-  { code: 'hi', name: 'हिन्दी', dir: 'ltr' },
-  { code: 'ar', name: 'العربية', dir: 'rtl' },
-  { code: 'ja', name: '日本語', dir: 'ltr' },
+  { code: 'en', name: 'English', flag: '🇬🇧', dir: 'ltr' },
+  { code: 'de', name: 'Deutsch', flag: '🇩🇪', dir: 'ltr' },
+  { code: 'fr', name: 'Français', flag: '🇫🇷', dir: 'ltr' },
+  { code: 'it', name: 'Italiano', flag: '🇮🇹', dir: 'ltr' },
+  { code: 'ko', name: '한국어', flag: '🇰🇷', dir: 'ltr' },
+  { code: 'zh-cn', name: '简体中文', flag: '🇨🇳', dir: 'ltr' },
+  { code: 'hi', name: 'हिन्दी', flag: '🇮🇳', dir: 'ltr' },
+  { code: 'ar', name: 'العربية', flag: '🇸🇦', dir: 'rtl' },
+  { code: 'ja', name: '日本語', flag: '🇯🇵', dir: 'ltr' },
 ];
 
 export const DEFAULT_LOCALE = 'en';
@@ -47,13 +49,15 @@ export function flatten(
 }
 
 /** Every language's words, by code. */
-export const TRANSLATIONS: Record<string, Record<string, string>> =
-  Object.fromEntries(
-    Object.entries(files).map(([path, messages]) => [
-      path.replace(/^.*\/(.+)\.json$/, '$1'),
-      flatten(messages),
-    ]),
-  );
+export const TRANSLATIONS: Record<
+  string,
+  Record<string, string>
+> = Object.fromEntries(
+  Object.entries(files).map(([path, messages]) => [
+    path.replace(/^.*\/(.+)\.json$/, '$1'),
+    flatten(messages),
+  ]),
+);
 
 /** The best of our languages for a browser's list (`navigator.languages`). */
 export function pickLocale(wanted: readonly string[]): string {

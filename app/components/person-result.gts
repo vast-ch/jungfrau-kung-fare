@@ -11,7 +11,8 @@ import type { LineItem, Option, PersonResult } from '../pricing/types.ts';
 import type IntlService from 'ember-intl/services/intl';
 
 const minus = (a: number, b: number) => a - b;
-const notConfirmed = (o: { confidence: string }) => o.confidence !== 'confirmed';
+const notConfirmed = (o: { confidence: string }) =>
+  o.confidence !== 'confirmed';
 const isEstimate = (o: { confidence: string }) => o.confidence === 'estimate';
 const ageIcon = (age: keyof typeof AGE_ICON) => AGE_ICON[age];
 const activityIcon = (a: keyof typeof ACTIVITY_ICON) => ACTIVITY_ICON[a];
@@ -24,11 +25,12 @@ export default class PersonResultCard extends Component<{
   @service declare intl: IntlService;
 
   get name() {
-    const { person } = this.args.result;
+    const person =
+      this.party.people.find((p) => p.id === this.args.result.person.id) ??
+      this.args.result.person;
 
-    return (
-      person.name ||
-      this.intl.t(`age.${person.age}.name`, { n: this.args.index + 1 })
+    return this.party.labelOf(person, (age, n) =>
+      this.intl.t(`age.${age}.name`, { n }),
     );
   }
 
@@ -64,12 +66,19 @@ export default class PersonResultCard extends Component<{
   }
 
   <template>
-    <li class="rounded-xl border border-white/10 bg-night-950/60 p-3" data-test-result={{@result.person.id}}>
+    <li
+      class="rounded-xl border border-white/10 bg-night-950/60 p-3"
+      data-test-result={{@result.person.id}}
+    >
       <div class="flex items-start gap-3">
-        <span class="text-2xl" aria-hidden="true">{{ageIcon @result.person.age}}</span>
+        <span class="text-2xl" aria-hidden="true">{{ageIcon
+            @result.person.age
+          }}</span>
         <div class="min-w-0 flex-1">
           <div class="flex items-baseline justify-between gap-2">
-            <h3 class="truncate font-heading text-sm font-bold tracking-wide">{{this.name}}</h3>
+            <h3
+              class="truncate font-heading text-sm font-bold tracking-wide"
+            >{{this.name}}</h3>
             {{#if @result.chosen}}
               <Money
                 @amount={{@result.chosen.total}}
@@ -81,9 +90,13 @@ export default class PersonResultCard extends Component<{
           </div>
           <p class="text-sm" aria-label={{t "person.wants"}}>
             {{#each @result.person.activities as |activity|}}
-              <span title={{t (concat "activity." activity ".label")}}>{{activityIcon activity}}</span>
+              <span
+                title={{t (concat "activity." activity ".label")}}
+              >{{activityIcon activity}}</span>
             {{else}}
-              <span class="text-xs text-white/60">{{t "result.taggingAlong"}}</span>
+              <span class="text-xs text-white/60">{{t
+                  "result.taggingAlong"
+                }}</span>
             {{/each}}
           </p>
         </div>
@@ -95,12 +108,18 @@ export default class PersonResultCard extends Component<{
             <li data-test-item={{item.key}}>
               <div class="flex items-baseline justify-between gap-2">
                 <span class="text-white/90">{{this.label item}}</span>
-                <Money @amount={{item.price}} @approx={{isEstimate item}} class="text-white/80" />
+                <Money
+                  @amount={{item.price}}
+                  @approx={{isEstimate item}}
+                  class="text-white/80"
+                />
               </div>
               {{#if item.why.length}}
                 <div class="mt-0.5 flex flex-wrap gap-1">
                   {{#each item.why as |why|}}
-                    <span class="rounded bg-cyan/10 px-1.5 py-0.5 text-[0.7rem] text-cyan-soft">{{t (concat "why." why)}}</span>
+                    <span
+                      class="rounded bg-cyan/10 px-1.5 py-0.5 text-[0.7rem] text-cyan-soft"
+                    >{{t (concat "why." why)}}</span>
                   {{/each}}
                 </div>
               {{/if}}
@@ -109,23 +128,37 @@ export default class PersonResultCard extends Component<{
         </ul>
 
         {{#if (notConfirmed @result.chosen)}}
-          <p class="mt-2 rounded-md border border-gold/40 bg-gold/10 px-2 py-1 text-xs text-gold" data-test-confidence>
+          <p
+            class="mt-2 rounded-md border border-gold/40 bg-gold/10 px-2 py-1 text-xs text-gold"
+            data-test-confidence
+          >
             {{t (concat "confidence." @result.chosen.confidence)}}
           </p>
         {{/if}}
 
         {{#if this.others.length}}
           <details class="group/others mt-2 text-xs">
-            <summary class="cursor-pointer list-none text-white/60 hover:text-white [&::-webkit-details-marker]:hidden">
-              <span class="inline-block transition group-open/others:rotate-90 rtl:-scale-x-100" aria-hidden="true">▸</span>
+            <summary
+              class="cursor-pointer list-none text-white/60 hover:text-white [&::-webkit-details-marker]:hidden"
+            >
+              <span
+                class="inline-block transition group-open/others:rotate-90 rtl:-scale-x-100"
+                aria-hidden="true"
+              >▸</span>
               {{t "result.others" count=this.others.length}}
             </summary>
             <ul class="mt-1.5 space-y-1">
               {{#each this.others as |other|}}
-                <li class="flex items-baseline justify-between gap-2 rounded bg-white/5 px-2 py-1" data-test-other={{other.id}}>
+                <li
+                  class="flex items-baseline justify-between gap-2 rounded bg-white/5 px-2 py-1"
+                  data-test-other={{other.id}}
+                >
                   <span class="text-white/80">{{this.optionLabel other}}</span>
                   <span class="whitespace-nowrap text-blood">
-                    +<Money @amount={{minus other.total @result.chosen.total}} @approx={{isEstimate other}} />
+                    +<Money
+                      @amount={{minus other.total @result.chosen.total}}
+                      @approx={{isEstimate other}}
+                    />
                   </span>
                 </li>
               {{/each}}
@@ -135,8 +168,13 @@ export default class PersonResultCard extends Component<{
 
         {{#if @result.chosen.terms.length}}
           <details class="group/terms mt-1 text-xs">
-            <summary class="cursor-pointer list-none text-white/60 hover:text-white [&::-webkit-details-marker]:hidden">
-              <span class="inline-block transition group-open/terms:rotate-90 rtl:-scale-x-100" aria-hidden="true">▸</span>
+            <summary
+              class="cursor-pointer list-none text-white/60 hover:text-white [&::-webkit-details-marker]:hidden"
+            >
+              <span
+                class="inline-block transition group-open/terms:rotate-90 rtl:-scale-x-100"
+                aria-hidden="true"
+              >▸</span>
               {{t "result.terms"}}
             </summary>
             <ul class="mt-1.5 list-disc space-y-1 ps-5 text-white/75">
@@ -144,21 +182,31 @@ export default class PersonResultCard extends Component<{
                 <li>{{t (concat "terms." term)}}</li>
               {{/each}}
             </ul>
-            {{#if this.url}}
-              <a href={{this.url}} target="_blank" rel="noopener" class="mt-1.5 inline-block text-cyan underline decoration-dotted underline-offset-2 hover:text-cyan-soft">
-                {{t "result.officialPage"}} ↗
-              </a>
-            {{/if}}
           </details>
         {{/if}}
+        {{#if this.url}}
+          <a
+            href={{this.url}}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-1.5 block w-fit text-xs text-cyan underline decoration-dotted underline-offset-2 hover:text-cyan-soft"
+          >
+            {{t "result.officialPage"}}
+            ↗
+          </a>
+        {{/if}}
       {{else}}
-        <div class="mt-2 rounded-md border border-blood/50 bg-blood/10 p-2 text-sm text-blood" data-test-impossible>
+        <div
+          class="mt-2 rounded-md border border-blood/50 bg-blood/10 p-2 text-sm text-blood"
+          data-test-impossible
+        >
           <p class="font-semibold">{{t "result.impossible"}}</p>
           {{#if @result.blocked.length}}
             <p class="mt-1 text-xs">
               {{t "result.blocked"}}
               {{#each @result.blocked as |activity|}}
-                {{activityIcon activity}} {{t (concat "activity." activity ".label")}}
+                {{activityIcon activity}}
+                {{t (concat "activity." activity ".label")}}
               {{/each}}
             </p>
           {{else}}

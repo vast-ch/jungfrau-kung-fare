@@ -1,8 +1,8 @@
 {
   "app": {
     "season": "Winter 2026/27",
-    "tagline": "Karate-chop the price list",
-    "intro": "Tell us who's coming and what they want to do. We untangle the Jungfrau Region passes and tell you what to buy, why, and what it costs, for each of you and all together.",
+    "tagline": "Karate-chop the Jungfrau price list",
+    "intro": "Tell us who's coming and what they want to do. We untangle the Jungfrau Region passes and tell you what to buy, why, and what it costs.",
     "language": "Language",
     "footer": "Not affiliated with the Jungfraubahnen. Prices are our best effort from the published price lists; the official price is what you pay at the counter.",
     "sources": "The research behind the numbers"
@@ -10,13 +10,33 @@
   "party": {
     "title": "Who's coming?",
     "empty": "Nobody yet. Add someone below, or pick a ready-made party.",
-    "preset": { "solo": "Solo", "couple": "Couple", "family": "Family" }
+    "preset": {
+      "solo": "Solo",
+      "couple": "Couple",
+      "family": "Family"
+    }
   },
   "age": {
-    "adult": { "band": "20+", "add": "Adult", "name": "Adult {n}" },
-    "youth": { "band": "16-19", "add": "Teen", "name": "Teen {n}" },
-    "child": { "band": "6-15", "add": "Kid", "name": "Kid {n}" },
-    "infant": { "band": "0-5", "add": "Little one", "name": "Little one {n}" }
+    "adult": {
+      "band": "20+",
+      "add": "Adult",
+      "name": "Adult {n}"
+    },
+    "youth": {
+      "band": "16-19",
+      "add": "Teen",
+      "name": "Teen {n}"
+    },
+    "child": {
+      "band": "6-15",
+      "add": "Kid",
+      "name": "Kid {n}"
+    },
+    "infant": {
+      "band": "0-5",
+      "add": "Little one",
+      "name": "Little one {n}"
+    }
   },
   "person": {
     "name": "Name",
@@ -27,11 +47,21 @@
     "infantFree": "Under 6 ride, ski and sledge for free. No ticket needed."
   },
   "activity": {
-    "ski": { "label": "Ski" },
-    "sledge": { "label": "Sledge" },
-    "hike": { "label": "Winter hike" },
-    "joch": { "label": "Jungfraujoch" },
-    "alps": { "label": "Other ski resorts" }
+    "ski": {
+      "label": "Ski"
+    },
+    "sledge": {
+      "label": "Sledge"
+    },
+    "hike": {
+      "label": "Winter hike"
+    },
+    "joch": {
+      "label": "Jungfraujoch"
+    },
+    "alps": {
+      "label": "Other ski resorts"
+    }
   },
   "card": {
     "none": "None",

@@ -28,9 +28,9 @@ export default class PersonEditor extends Component<{
   cards = CARDS;
 
   get placeholder() {
-    return this.intl.t(`age.${this.args.person.age}.name`, {
-      n: this.args.index + 1,
-    });
+    return this.party.labelOf({ ...this.args.person, name: '' }, (age, n) =>
+      this.intl.t(`age.${age}.name`, { n }),
+    );
   }
 
   rename = (event: Event) => {
@@ -72,7 +72,11 @@ export default class PersonEditor extends Component<{
       </div>
 
       <div class="space-y-3">
-        <div role="group" aria-label={{t "person.age"}} class="flex flex-wrap gap-1.5">
+        <div
+          role="group"
+          aria-label={{t "person.age"}}
+          class="flex flex-wrap gap-1.5"
+        >
           {{#each this.ages as |age|}}
             <Chip
               @pressed={{eq @person.age age}}
@@ -85,7 +89,11 @@ export default class PersonEditor extends Component<{
           {{/each}}
         </div>
 
-        <div role="group" aria-label={{t "person.wants"}} class="flex flex-wrap gap-1.5">
+        <div
+          role="group"
+          aria-label={{t "person.wants"}}
+          class="flex flex-wrap gap-1.5"
+        >
           {{#each this.activities as |activity|}}
             <Chip
               @pressed={{includes @person.activities activity}}
@@ -105,12 +113,19 @@ export default class PersonEditor extends Component<{
             <summary
               class="flex cursor-pointer list-none items-center gap-2 text-xs text-white/60 hover:text-white [&::-webkit-details-marker]:hidden"
             >
-              <span class="transition group-open/card:rotate-90 rtl:-scale-x-100" aria-hidden="true">▸</span>
+              <span
+                class="transition group-open/card:rotate-90 rtl:-scale-x-100"
+                aria-hidden="true"
+              >▸</span>
               {{t "person.card"}}:
               <strong class="text-gold">{{icon CARD_ICON @person.card}}
                 {{t (concat "card." @person.card)}}</strong>
             </summary>
-            <div class="mt-2 flex flex-wrap gap-1.5" role="group" aria-label={{t "person.card"}}>
+            <div
+              class="mt-2 flex flex-wrap gap-1.5"
+              role="group"
+              aria-label={{t "person.card"}}
+            >
               {{#each this.cards as |card|}}
                 <Chip
                   @pressed={{eq @person.card card}}

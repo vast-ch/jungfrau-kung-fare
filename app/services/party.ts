@@ -1,4 +1,6 @@
 import Service from '@ember/service';
+
+import type Owner from '@ember/owner';
 import { tracked } from '@glimmer/tracking';
 
 import { compute } from '../pricing/engine.ts';
@@ -17,7 +19,10 @@ import type {
 } from '../pricing/types.ts';
 
 /** Ready-made parties, one click each. */
-export const PRESETS: Record<string, { age: AgeBand; activities: Activity[] }[]> = {
+export const PRESETS: Record<
+  string,
+  { age: AgeBand; activities: Activity[] }[]
+> = {
   solo: [{ age: 'adult', activities: ['ski'] }],
   couple: [
     { age: 'adult', activities: ['ski'] },
@@ -46,7 +51,7 @@ export default class PartyService extends Service {
 
   #next = 1;
 
-  constructor(owner: object) {
+  constructor(owner: Owner) {
     super(owner);
     this.load();
   }
@@ -87,18 +92,20 @@ export default class PartyService extends Service {
         card: last?.card ?? 'none',
       },
     ];
-    this.save();
-  }
+    this.syncUrl();
+  };
 
   remove = (id: string) => {
     this.people = this.people.filter((p) => p.id !== id);
-    this.save();
-  }
+    this.syncUrl();
+  };
 
   update = (id: string, change: Partial<Person>) => {
-    this.people = this.people.map((p) => (p.id === id ? { ...p, ...change } : p));
-    this.save();
-  }
+    this.people = this.people.map((p) =>
+      p.id === id ? { ...p, ...change } : p,
+    );
+    this.syncUrl();
+  };
 
   toggleActivity = (id: string, activity: Activity) => {
     const person = this.people.find((p) => p.id === id);
@@ -110,38 +117,47 @@ export default class PartyService extends Service {
       : [...person.activities, activity];
 
     this.update(id, { activities });
-  }
+  };
 
   setCard = (id: string, card: Card) => {
     this.update(id, { card });
-  }
+  };
 
   /** The same card for everyone: one click for a family of GA holders. */
   setCardForAll = (card: Card) => {
     this.people = this.people.map((p) => ({ ...p, card }));
-    this.save();
-  }
+    this.syncUrl();
+  };
 
   preset = (name: keyof typeof PRESETS) => {
     this.people = [];
     for (const { age, activities } of PRESETS[name] ?? []) {
       this.add(age, [...activities]);
     }
-  }
+  };
 
   reset = () => {
     this.people = [];
     this.trip = this.defaultTrip();
     this.#next = 1;
     this.add('adult', ['ski']);
+  };
+
+  /** Its name, or "Kid 2": numbered within its age, in the given words. */
+  labelOf(person: Person, word: (age: AgeBand, n: number) => string) {
+    if (person.name) return person.name;
+
+    const same = this.people.filter((p) => p.age === person.age);
+
+    return word(person.age, same.findIndex((p) => p.id === person.id) + 1);
   }
 
   // --- the trip
 
   setTrip = (change: Partial<Trip>) => {
     this.trip = { ...this.trip, ...change };
-    this.save();
-  }
+    this.syncUrl();
+  };
 
   // --- the URL
 
@@ -175,7 +191,7 @@ export default class PartyService extends Service {
     return url.toString();
   }
 
-  save() {
+  syncUrl() {
     if (typeof window === 'undefined') return;
     window.history.replaceState(window.history.state, '', this.shareUrl);
   }

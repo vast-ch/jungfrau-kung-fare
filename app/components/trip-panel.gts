@@ -33,15 +33,24 @@ export default class TripPanel extends Component {
   }
 
   get isMany() {
-    return this.party.trip.days > 0 && !this.dayChoices.includes(this.party.trip.days);
+    return (
+      this.party.trip.days > 0 &&
+      !this.dayChoices.includes(this.party.trip.days)
+    );
   }
 
   <template>
     <Panel @level="2UP" @title={{t "trip.title"}}>
       <div class="space-y-5">
         <div>
-          <h3 class="mb-2 text-sm font-semibold text-white/80">{{t "trip.days"}}</h3>
-          <div class="flex flex-wrap gap-1.5" role="group" aria-label={{t "trip.days"}}>
+          <h3 class="mb-2 text-sm font-semibold text-white/80">{{t
+              "trip.days"
+            }}</h3>
+          <div
+            class="flex flex-wrap gap-1.5"
+            role="group"
+            aria-label={{t "trip.days"}}
+          >
             {{#each this.dayChoices as |days|}}
               <Chip
                 @pressed={{eq this.party.trip.days days}}
@@ -58,7 +67,14 @@ export default class TripPanel extends Component {
               data-test-days="0"
             >{{t "trip.season"}}</Chip>
             {{#if this.isMany}}
-              <Chip @pressed={{true}} @tone="cyan" @onClick={{fn this.party.setTrip (hash days=this.party.trip.days)}}>
+              <Chip
+                @pressed={{true}}
+                @tone="cyan"
+                @onClick={{fn
+                  this.party.setTrip
+                  (hash days=this.party.trip.days)
+                }}
+              >
                 {{t "trip.nDays" count=this.party.trip.days}}
               </Chip>
             {{/if}}
@@ -67,8 +83,14 @@ export default class TripPanel extends Component {
 
         <div class="grid gap-4 sm:grid-cols-2">
           <div>
-            <h3 class="mb-2 text-sm font-semibold text-white/80">{{t "trip.when"}}</h3>
-            <div class="flex flex-wrap gap-1.5" role="group" aria-label={{t "trip.when"}}>
+            <h3 class="mb-2 text-sm font-semibold text-white/80">{{t
+                "trip.when"
+              }}</h3>
+            <div
+              class="flex flex-wrap gap-1.5"
+              role="group"
+              aria-label={{t "trip.when"}}
+            >
               <Chip
                 @pressed={{not this.party.trip.highSeason}}
                 @tone="laser"
@@ -82,13 +104,19 @@ export default class TripPanel extends Component {
                 data-test-season="high"
               >🔥 {{t "trip.highSeason"}}</Chip>
             </div>
-            <p class="mt-1.5 text-xs text-white/60">{{t "trip.highSeasonDates" dates=this.party.season.highSeason}}</p>
+            <p class="mt-1.5 text-xs text-white/60">{{t
+                "trip.highSeasonDates"
+                dates=this.party.season.highSeason
+              }}</p>
             {{#if (eq this.party.trip.days 1)}}
               <div class="mt-2">
                 <Chip
                   @pressed={{this.party.trip.saturday}}
                   @tone="laser"
-                  @onClick={{fn this.party.setTrip (hash saturday=(not this.party.trip.saturday))}}
+                  @onClick={{fn
+                    this.party.setTrip
+                    (hash saturday=(not this.party.trip.saturday))
+                  }}
                   data-test-saturday
                 >📅 {{t "trip.saturday"}}</Chip>
               </div>
@@ -96,18 +124,26 @@ export default class TripPanel extends Component {
           </div>
 
           <div>
-            <h3 class="mb-2 text-sm font-semibold text-white/80">{{t "trip.extras"}}</h3>
+            <h3 class="mb-2 text-sm font-semibold text-white/80">{{t
+                "trip.extras"
+              }}</h3>
             <div class="flex flex-wrap gap-1.5">
               <Chip
                 @pressed={{this.party.trip.residents}}
                 @tone="gold"
-                @onClick={{fn this.party.setTrip (hash residents=(not this.party.trip.residents))}}
+                @onClick={{fn
+                  this.party.setTrip
+                  (hash residents=(not this.party.trip.residents))
+                }}
                 data-test-residents
               >🏡 {{t "trip.residents"}}</Chip>
               <Chip
                 @pressed={{this.party.trip.advanceSale}}
                 @tone="gold"
-                @onClick={{fn this.party.setTrip (hash advanceSale=(not this.party.trip.advanceSale))}}
+                @onClick={{fn
+                  this.party.setTrip
+                  (hash advanceSale=(not this.party.trip.advanceSale))
+                }}
                 data-test-advance
               >⏰ {{t "trip.advanceSale" date=this.advanceDate}}</Chip>
             </div>
@@ -116,15 +152,22 @@ export default class TripPanel extends Component {
 
         {{#if this.party.people.length}}
           <div>
-            <h3 class="mb-2 text-sm font-semibold text-white/80">{{t "trip.cardForAll"}}</h3>
-            <div class="flex flex-wrap gap-1.5" role="group" aria-label={{t "trip.cardForAll"}}>
+            <h3 class="mb-2 text-sm font-semibold text-white/80">{{t
+                "trip.cardForAll"
+              }}</h3>
+            <div
+              class="flex flex-wrap gap-1.5"
+              role="group"
+              aria-label={{t "trip.cardForAll"}}
+            >
               {{#each this.cards as |card|}}
                 <Chip
                   @pressed={{eq this.allCard card}}
                   @tone="gold"
                   @onClick={{fn this.party.setCardForAll card}}
                   data-test-card-all={{card}}
-                ><span aria-hidden="true">{{icon card}}</span> {{t (concat "card." card)}}</Chip>
+                ><span aria-hidden="true">{{icon card}}</span>
+                  {{t (concat "card." card)}}</Chip>
               {{/each}}
             </div>
           </div>

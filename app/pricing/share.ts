@@ -42,11 +42,7 @@ const invert = <K extends string>(map: Record<K, string>) =>
 export function encodeParty(party: Party): Record<string, string> {
   const who = party.people
     .map((p) =>
-      [
-        AGE[p.age],
-        p.activities.map((a) => ACTIVITY[a]).join(''),
-        CARD[p.card],
-      ]
+      [AGE[p.age], p.activities.map((a) => ACTIVITY[a]).join(''), CARD[p.card]]
         .join('-')
         .replace(/-+$/, ''),
     )
@@ -59,7 +55,9 @@ export function encodeParty(party: Party): Record<string, string> {
   const params: Record<string, string> = { who, trip };
 
   if (party.people.some((p) => p.name)) {
-    params['names'] = party.people.map((p) => p.name.replace(/,/g, ' ')).join(',');
+    params['names'] = party.people
+      .map((p) => p.name.replace(/,/g, ' '))
+      .join(',');
   }
 
   return params;
@@ -102,7 +100,8 @@ export function decodeParty(
     const [days = '', flags = ''] = tripParam.split('.');
     const parsed = Number.parseInt(days, 10);
 
-    if (Number.isFinite(parsed) && parsed >= 0 && parsed <= 30) trip.days = parsed;
+    if (Number.isFinite(parsed) && parsed >= 0 && parsed <= 30)
+      trip.days = parsed;
     for (const [key, flag] of FLAGS) {
       (trip[key] as boolean) = flags.includes(flag);
     }

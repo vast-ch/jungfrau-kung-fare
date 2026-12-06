@@ -1,8 +1,8 @@
-@import 'tailwindcss';
-@import '@fontsource/monoton';
-@import '@fontsource-variable/orbitron';
-@import '@fontsource/vt323';
-@import '@fontsource-variable/space-grotesk';
+@import "tailwindcss";
+@import "@fontsource/monoton";
+@import "@fontsource-variable/orbitron";
+@import "@fontsource/vt323";
+@import "@fontsource-variable/space-grotesk";
 
 /*
  * 1985 called, it wants its price list back. Neon on a night sky, a chrome
@@ -23,16 +23,14 @@
   --color-laser: #39ff14;
   --color-sunset: #ff7a18;
   --color-gold: #ffe600;
-  --color-blood: #ff3355;
-
-  --font-display: 'Monoton', 'Orbitron Variable', system-ui, sans-serif;
-  --font-heading: 'Orbitron Variable', system-ui, sans-serif;
+  --color-blood: #f35;
+  --font-display: "Monoton", "Orbitron Variable", system-ui, sans-serif;
+  --font-heading: "Orbitron Variable", system-ui, sans-serif;
   --font-sans:
-    'Space Grotesk Variable', system-ui, -apple-system, 'Segoe UI', 'Noto Sans',
-    'Noto Sans Devanagari', 'Noto Sans Arabic', 'Hiragino Sans',
-    'Apple SD Gothic Neo', 'PingFang SC', 'Microsoft YaHei', sans-serif;
-  --font-led: 'VT323', ui-monospace, monospace;
-
+    "Space Grotesk Variable", system-ui, -apple-system, "Segoe UI", "Noto Sans",
+    "Noto Sans Devanagari", "Noto Sans Arabic", "Hiragino Sans",
+    "Apple SD Gothic Neo", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-led: "VT323", ui-monospace, monospace;
   --animate-grid: grid-scroll 1.6s linear infinite;
   --animate-flicker: flicker 6s linear infinite;
 
@@ -48,12 +46,15 @@
     100% {
       opacity: 1;
     }
+
     93% {
       opacity: 0.6;
     }
+
     94% {
       opacity: 1;
     }
+
     96% {
       opacity: 0.75;
     }
@@ -88,26 +89,26 @@ html {
   );
   background-clip: text;
   color: transparent;
-  filter: drop-shadow(0 0 0.35rem rgb(255 43 214 / 0.65))
+  filter: drop-shadow(0 0 0.35rem rgb(255 43 214 / 65%))
     drop-shadow(0 2px 0 #2a0b4f);
 }
 
 @utility glow-pink {
   box-shadow:
-    0 0 0.5rem rgb(255 43 214 / 0.55),
-    inset 0 0 0.75rem rgb(255 43 214 / 0.2);
+    0 0 0.5rem rgb(255 43 214 / 55%),
+    inset 0 0 0.75rem rgb(255 43 214 / 20%);
 }
 
 @utility glow-cyan {
   box-shadow:
-    0 0 0.5rem rgb(34 243 255 / 0.5),
-    inset 0 0 0.75rem rgb(34 243 255 / 0.15);
+    0 0 0.5rem rgb(34 243 255 / 50%),
+    inset 0 0 0.75rem rgb(34 243 255 / 15%);
 }
 
 @utility text-glow {
   text-shadow:
-    0 0 0.4rem currentColor,
-    0 0 1.2rem currentColor;
+    0 0 0.4rem currentcolor,
+    0 0 1.2rem currentcolor;
 }
 
 /* The sun: a gradient disc cut into stripes towards the horizon */
@@ -130,8 +131,8 @@ html {
 /* The laser grid, in perspective under the horizon */
 @utility synth-grid {
   background-image:
-    linear-gradient(to right, rgb(255 43 214 / 0.7) 2px, transparent 2px),
-    linear-gradient(to bottom, rgb(255 43 214 / 0.7) 2px, transparent 2px);
+    linear-gradient(to right, rgb(255 43 214 / 70%) 2px, transparent 2px),
+    linear-gradient(to bottom, rgb(255 43 214 / 70%) 2px, transparent 2px);
   background-size: 4rem 4rem;
   transform: perspective(14rem) rotateX(62deg);
   transform-origin: top center;
@@ -141,8 +142,8 @@ html {
 @utility scanlines {
   background: repeating-linear-gradient(
     180deg,
-    rgb(0 0 0 / 0) 0 2px,
-    rgb(0 0 0 / 0.18) 2px 3px
+    rgb(0 0 0 / 0%) 0 2px,
+    rgb(0 0 0 / 18%) 2px 3px
   );
 }
 

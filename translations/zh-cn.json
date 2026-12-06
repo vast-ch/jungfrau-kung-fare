@@ -1,0 +1,161 @@
+{
+  "app": {
+    "season": "2026/27 冬季",
+    "tagline": "一记空手道劈开少女峰价目表",
+    "intro": "告诉我们谁来、想做什么。我们帮你理清少女峰地区的各种通票，告诉你该买什么、为什么、要花多少钱。",
+    "language": "语言",
+    "footer": "与少女峰铁路无关。价格根据已公布的价目表尽力整理，以售票处实际价格为准。",
+    "sources": "数字背后的调查"
+  },
+  "party": {
+    "title": "谁来？",
+    "empty": "还没有人。在下面添加，或选一个现成的组合。",
+    "preset": {
+      "solo": "一个人",
+      "couple": "两个人",
+      "family": "一家人"
+    }
+  },
+  "age": {
+    "adult": {
+      "band": "20岁以上",
+      "add": "成人",
+      "name": "成人 {n}"
+    },
+    "youth": {
+      "band": "16-19岁",
+      "add": "青少年",
+      "name": "青少年 {n}"
+    },
+    "child": {
+      "band": "6-15岁",
+      "add": "儿童",
+      "name": "儿童 {n}"
+    },
+    "infant": {
+      "band": "0-5岁",
+      "add": "幼儿",
+      "name": "幼儿 {n}"
+    }
+  },
+  "person": {
+    "name": "名字",
+    "remove": "删除",
+    "age": "年龄",
+    "wants": "想要",
+    "card": "交通卡",
+    "infantFree": "6岁以下乘车、滑雪、滑雪橇全部免费，无需购票。"
+  },
+  "activity": {
+    "ski": {
+      "label": "滑雪"
+    },
+    "sledge": {
+      "label": "雪橇"
+    },
+    "hike": {
+      "label": "冬季徒步"
+    },
+    "joch": {
+      "label": "少女峰"
+    },
+    "alps": {
+      "label": "其他滑雪场"
+    }
+  },
+  "card": {
+    "none": "没有",
+    "halfFare": "半价卡",
+    "ga": "GA",
+    "stp": "瑞士旅行通票",
+    "summerPass": "Unlimited Summer Pass 2026"
+  },
+  "trip": {
+    "title": "多久？什么时候？",
+    "days": "在山上的天数",
+    "season": "整个雪季",
+    "nDays": "{count, plural, other {#天}}",
+    "when": "时间",
+    "lowSeason": "淡季",
+    "highSeason": "旺季",
+    "highSeasonDates": "旺季：{dates}。一日票周末按旺季计价。",
+    "saturday": "是星期六",
+    "extras": "影响价格的因素",
+    "residents": "我们住在本地区（有居民证）",
+    "advanceSale": "在{date, date, ::MMMMd}前购买",
+    "cardForAll": "所有人的交通卡"
+  },
+  "result": {
+    "title": "账单",
+    "summary": "{people, plural, =0 {0人} other {#人}}，{days, plural, =0 {整个雪季} other {#天}}",
+    "taggingAlong": "只是一起来",
+    "others": "{count, plural, other {另外#种方式}}",
+    "terms": "细则",
+    "officialPage": "官方页面",
+    "impossible": "没有通票能满足这些要求。",
+    "blocked": "本次行程无法实现：",
+    "noCombo": "每个愿望单独都可以，但没有一张通票全部包含。去掉一个或改变天数。",
+    "someImpossible": "有人找不到合适的通票，见下方。",
+    "share": "分享这个方案",
+    "copied": "链接已复制！",
+    "reset": "重新开始",
+    "see": "查看",
+    "disclaimer": "≈ 表示估算：官方价格尚未公布。购买前请查看官方页面。"
+  },
+  "item": {
+    "topTicket": "少女峰 Top Ticket",
+    "jochTicket": "少女峰车票（无通票）",
+    "infant": "免费，6岁以下",
+    "nothing": "无需购买"
+  },
+  "why": {
+    "highSeason": "旺季",
+    "reduced": "凭交通卡优惠",
+    "advanceSale": "预售价",
+    "biggerTier": "买更长的通票反而更便宜",
+    "infantFree": "6岁以下免费",
+    "jochIncluded": "含少女峰",
+    "kidsFree": "持此通票儿童免费",
+    "saturdayPayer": "为孩子换来周六免费",
+    "saturdayFree": "周六有成人付费即免费"
+  },
+  "confidence": {
+    "confirmed": "已确认",
+    "unconfirmed": "❓ 未确认：网上未公布，来自印刷传单和售票处。",
+    "estimate": "≈ 估算：今冬官方价格尚未公布。"
+  },
+  "hint": {
+    "title": "省钱功夫招式",
+    "dropActivity": "{name}不去{activity}：省 {saving}",
+    "dropActivityAll": "没人去{activity}：省 {saving}",
+    "advanceSale": "{date, date, ::MMMMd}前购买：省 {saving}",
+    "lowSeason": "避开旺季：省 {saving}",
+    "saturday": "选星期六，孩子免费滑雪：省 {saving}",
+    "halfFare": "{name}办半价卡：省 {saving}（卡本身另付费）",
+    "wholeSeason": "用季票代替日票：省 {saving}"
+  },
+  "terms": {
+    "photo": "限本人使用，不可转让，需照片。",
+    "residentsCard": "须持当地政府发放的居民证（Einheimischen-Ausweis，约 CHF 10，每年更新）。",
+    "residentsCounter": "不在网上销售：请到少女峰铁路售票处询问，例如因特拉肯 Metropole 酒店或因特拉肯东站。",
+    "residentsUnpublished": "价格未在网上公布，来自少女峰铁路的印刷传单。",
+    "alpsResorts": "阿德尔博登-伦克、阿莱奇冰川区、英格堡-铁力士也可用，另有7个合作雪场各3天。",
+    "alpsAnnual": "全年有效，含夏季。",
+    "noRefundWeather": "恶劣天气、雪量不足或设施关闭不予退款。",
+    "highSeasonAdults": "旺季价只适用于成人；青少年和儿童整个冬季按普通价。",
+    "schilthornUphill": "1日和2日通票在雪朗峰只限上行；其余需补差价。",
+    "swissPassCard": "网上购买可载入 SwissPass 卡，或到现场领取 KeyCard。",
+    "cancelDayBefore": "首日前一天 23:59 前可免费取消。",
+    "noSkiing": "不能滑雪：雪橇或徒步通票不能上雪道。",
+    "bussalp2Days": "去 Bussalp 的巴士从2日票起才可用。",
+    "noFamilyCard": "青少年卡、孙辈卡和瑞士家庭卡无效。",
+    "nightRun": "夜间雪橇道 18:45 后无效（有优惠晚间票）。",
+    "noCommuting": "仅限休闲：不能用于上班上学（滥用罚 CHF 200）。",
+    "showCard": "享受优惠价时，乘车请携带半价卡、GA 或 Summer Pass。",
+    "familyCardOk": "可配合青少年卡、孙辈卡和瑞士家庭卡使用。",
+    "travelPricesOld": "价格只公布到 2026年12月12日；冬季价格可能不同。",
+    "noBussalp": "不含去 Bussalp、Waldspitz 和 Grosse Scheidegg 的巴士。",
+    "boats": "也包括图恩湖和布里恩茨湖的火车、缆车和游船。",
+    "jochKidsFree": "16岁以下凭衔接票免费上少女峰。"
+  }
+}

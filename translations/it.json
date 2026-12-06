@@ -1,0 +1,161 @@
+{
+  "app": {
+    "season": "Inverno 2026/27",
+    "tagline": "Il listino della Jungfrau a colpi di karate",
+    "intro": "Dicci chi viene e cosa vuole fare. Districhiamo gli abbonamenti della Jungfrau Region e ti diciamo cosa comprare, perché e quanto costa.",
+    "language": "Lingua",
+    "footer": "Non affiliato alle Jungfraubahnen. I prezzi sono ricavati al meglio dai listini pubblicati; vale il prezzo pagato allo sportello.",
+    "sources": "La ricerca dietro ai numeri"
+  },
+  "party": {
+    "title": "Chi viene?",
+    "empty": "Ancora nessuno. Aggiungi qualcuno qui sotto o scegli un gruppo già pronto.",
+    "preset": {
+      "solo": "Da solo",
+      "couple": "In coppia",
+      "family": "Famiglia"
+    }
+  },
+  "age": {
+    "adult": {
+      "band": "20+",
+      "add": "Adulto",
+      "name": "Adulto {n}"
+    },
+    "youth": {
+      "band": "16-19",
+      "add": "Ragazzo",
+      "name": "Ragazzo {n}"
+    },
+    "child": {
+      "band": "6-15",
+      "add": "Bambino",
+      "name": "Bambino {n}"
+    },
+    "infant": {
+      "band": "0-5",
+      "add": "Piccolo",
+      "name": "Piccolo {n}"
+    }
+  },
+  "person": {
+    "name": "Nome",
+    "remove": "Rimuovi",
+    "age": "Età",
+    "wants": "Vuole",
+    "card": "Carta di viaggio",
+    "infantFree": "Sotto i 6 anni treni, sci e slittino sono gratis. Nessun biglietto."
+  },
+  "activity": {
+    "ski": {
+      "label": "Sciare"
+    },
+    "sledge": {
+      "label": "Slittino"
+    },
+    "hike": {
+      "label": "Escursioni invernali"
+    },
+    "joch": {
+      "label": "Jungfraujoch"
+    },
+    "alps": {
+      "label": "Altri comprensori"
+    }
+  },
+  "card": {
+    "none": "Nessuna",
+    "halfFare": "Metà-prezzo",
+    "ga": "AG",
+    "stp": "Swiss Travel Pass",
+    "summerPass": "Unlimited Summer Pass 2026"
+  },
+  "trip": {
+    "title": "Quanto tempo, e quando?",
+    "days": "Giorni in montagna",
+    "season": "Tutta la stagione",
+    "nDays": "{count, plural, one {# giorno} other {# giorni}}",
+    "when": "Quando",
+    "lowSeason": "Bassa stagione",
+    "highSeason": "Alta stagione",
+    "highSeasonDates": "Alta stagione: {dates}. Per i giornalieri il fine settimana conta come alta stagione.",
+    "saturday": "È un sabato",
+    "extras": "Cosa cambia il prezzo",
+    "residents": "Abitiamo nella regione (Einheimischen-Ausweis)",
+    "advanceSale": "Acquisto entro il {date, date, ::dMMMM}",
+    "cardForAll": "Carta di viaggio per tutti"
+  },
+  "result": {
+    "title": "Il conto",
+    "summary": "{people, plural, =0 {nessuno} one {# persona} other {# persone}}, {days, plural, =0 {tutta la stagione} one {# giorno} other {# giorni}}",
+    "taggingAlong": "Viene solo per compagnia",
+    "others": "{count, plural, one {# altra possibilità} other {# altre possibilità}}",
+    "terms": "Le clausole in piccolo",
+    "officialPage": "Pagina ufficiale",
+    "impossible": "Nessun abbonamento fa tutto questo.",
+    "blocked": "Non possibile in questo viaggio:",
+    "noCombo": "Ogni desiderio funziona da solo, ma nessun abbonamento li copre tutti. Togline uno o cambia i giorni.",
+    "someImpossible": "Per qualcuno non c’è un abbonamento adatto: vedi sotto.",
+    "share": "Condividi l’affare",
+    "copied": "Link copiato!",
+    "reset": "Ricomincia",
+    "see": "Vedi",
+    "disclaimer": "≈ indica una stima: non c’è ancora un prezzo ufficiale. Controlla la pagina ufficiale prima di comprare."
+  },
+  "item": {
+    "topTicket": "Jungfraujoch Top Ticket",
+    "jochTicket": "Biglietto Jungfraujoch, senza abbonamento",
+    "infant": "Gratis, sotto i 6 anni",
+    "nothing": "Niente da comprare"
+  },
+  "why": {
+    "highSeason": "alta stagione",
+    "reduced": "ridotto con la tua carta",
+    "advanceSale": "prezzo di prevendita",
+    "biggerTier": "qui un abbonamento più lungo costa meno",
+    "infantFree": "sotto i 6 anni: gratis",
+    "jochIncluded": "Jungfraujoch incluso",
+    "kidsFree": "gratis per i bambini con questo abbonamento",
+    "saturdayPayer": "regala il sabato gratis ai bambini",
+    "saturdayFree": "gratis il sabato con un adulto pagante"
+  },
+  "confidence": {
+    "confirmed": "Confermato",
+    "unconfirmed": "❓ Non confermato: non pubblicato online, dal volantino stampato e dallo sportello.",
+    "estimate": "≈ Stima: il prezzo ufficiale di quest’inverno non è ancora pubblicato."
+  },
+  "hint": {
+    "title": "Mosse di kung-fu per risparmiare",
+    "dropActivity": "{name} rinuncia a {activity}: risparmi {saving}",
+    "dropActivityAll": "Nessuno fa {activity}: risparmi {saving}",
+    "advanceSale": "Compra entro il {date, date, ::dMMMM}: risparmi {saving}",
+    "lowSeason": "Vieni fuori dall’alta stagione: risparmi {saving}",
+    "saturday": "Scegli un sabato, i bambini sciano gratis: risparmi {saving}",
+    "halfFare": "{name} con il metà-prezzo: risparmi {saving} (la carta stessa si paga a parte)",
+    "wholeSeason": "Abbonamenti stagionali invece dei giornalieri: risparmi {saving}"
+  },
+  "terms": {
+    "photo": "Personale e non trasferibile, con foto.",
+    "residentsCard": "Solo con l’Einheimischen-Ausweis, la tessera dei residenti del tuo comune (circa CHF 10, rinnovata ogni anno).",
+    "residentsCounter": "Non in vendita online: chiedi a uno sportello delle Jungfraubahnen, p. es. all’Hotel Metropole di Interlaken o a Interlaken Ost.",
+    "residentsUnpublished": "Il prezzo non è pubblicato online; viene dal volantino stampato delle Jungfraubahnen.",
+    "alpsResorts": "Vale anche ad Adelboden-Lenk, Aletsch Arena ed Engelberg-Titlis, più 3 giorni in ciascuno dei 7 comprensori partner.",
+    "alpsAnnual": "Valido tutto l’anno, estate compresa.",
+    "noRefundWeather": "Nessun rimborso per maltempo, poca neve o impianti chiusi.",
+    "highSeasonAdults": "I prezzi di alta stagione valgono solo per gli adulti; ragazzi e bambini pagano il prezzo normale tutto l’inverno.",
+    "schilthornUphill": "Gli abbonamenti di 1 e 2 giorni valgono solo in salita sullo Schilthorn; il resto costa un supplemento.",
+    "swissPassCard": "Se comprato online, si carica sulla tua SwissPass o su una KeyCard da ritirare sul posto.",
+    "cancelDayBefore": "Annullamento gratuito fino alle 23:59 del giorno prima.",
+    "noSkiing": "Niente sci: con un abbonamento slittino o escursioni non si va sulle piste.",
+    "bussalp2Days": "Il bus per la Bussalp solo dall’abbonamento di 2 giorni.",
+    "noFamilyCard": "La carta Junior, la carta Nipotini e la Swiss Family Card non sono valide.",
+    "nightRun": "Non valido dopo le 18:45 per la slittata notturna (c’è un biglietto serale ridotto).",
+    "noCommuting": "Solo tempo libero: non per andare al lavoro o a scuola (l’abuso costa CHF 200).",
+    "showCard": "Con il prezzo ridotto porta in treno il metà-prezzo, l’AG o il Summer Pass.",
+    "familyCardOk": "La carta Junior, la carta Nipotini e la Swiss Family Card sono valide.",
+    "travelPricesOld": "Prezzi pubblicati solo fino al 12.12.2026; il prezzo invernale può cambiare.",
+    "noBussalp": "I bus per Bussalp, Waldspitz e Grosse Scheidegg non sono inclusi.",
+    "boats": "Anche treni, impianti e battelli sui laghi di Thun e di Brienz.",
+    "jochKidsFree": "I minori di 16 anni salgono gratis allo Jungfraujoch con il biglietto di collegamento."
+  }
+}

@@ -1,5 +1,5 @@
 const ENV = {
-  modulePrefix: 'kung-fare',
+  modulePrefix: 'jungfrau-kung-fare',
   environment: import.meta.env.DEV ? 'development' : 'production',
   rootURL: import.meta.env.BASE_URL,
   locationType: 'history',

@@ -11,11 +11,15 @@ const Panel: TOC<{
     ...attributes
   >
     <header class="mb-4 flex flex-wrap items-baseline justify-between gap-2">
-      <h2 class="flex items-baseline gap-3 font-heading text-lg font-bold tracking-wider text-cyan uppercase text-glow sm:text-xl">
+      <h2 class="flex items-center gap-3">
         {{#if @level}}
-          <span class="font-led text-2xl text-gold normal-case">{{@level}}</span>
+          <span
+            class="rounded-md bg-gold px-2 py-0.5 font-led text-xl leading-none text-night-950"
+          >{{@level}}</span>
         {{/if}}
-        {{@title}}
+        <span
+          class="font-heading text-lg font-bold tracking-wider text-cyan uppercase [text-shadow:0_0_0.4rem_rgb(34_243_255/0.5)] sm:text-xl"
+        >{{@title}}</span>
       </h2>
       {{yield to="aside"}}
     </header>

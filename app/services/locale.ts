@@ -39,8 +39,8 @@ export default class LocaleService extends Service {
 
     this.use(
       pickLocale(
-        [fromUrl, stored, ...navigator.languages].filter(
-          (tag): tag is string => Boolean(tag),
+        [fromUrl, stored, ...navigator.languages].filter((tag): tag is string =>
+          Boolean(tag),
         ),
       ),
       false,

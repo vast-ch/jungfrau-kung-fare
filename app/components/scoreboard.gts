@@ -32,12 +32,13 @@ export default class Scoreboard extends Component {
   }
 
   nameOf = (id: string) => {
-    const index = this.party.people.findIndex((p) => p.id === id);
-    const person = this.party.people[index];
+    const person = this.party.people.find((p) => p.id === id);
 
     if (!person) return '';
 
-    return person.name || this.intl.t(`age.${person.age}.name`, { n: index + 1 });
+    return this.party.labelOf(person, (age, n) =>
+      this.intl.t(`age.${age}.name`, { n }),
+    );
   };
 
   hintText = (hint: Hint) => {
@@ -59,7 +60,7 @@ export default class Scoreboard extends Component {
 
     try {
       if (navigator.share) {
-        await navigator.share({ title: 'Kung Fare', url });
+        await navigator.share({ title: 'Jungfrau Kung Fare', url });
         return;
       }
       await navigator.clipboard.writeText(url);
@@ -77,13 +78,24 @@ export default class Scoreboard extends Component {
       aria-live="polite"
       data-test-scoreboard
     >
-      <div class="border-b border-cyan/30 bg-gradient-to-r from-pink/20 via-night-900 to-cyan/20 p-4 text-center">
-        <h2 class="font-heading text-xs font-bold tracking-[0.3em] text-cyan uppercase">{{t "result.title"}}</h2>
-        <p class="mt-1 animate-flicker font-led text-6xl leading-none text-laser text-glow" data-test-total>
+      <div
+        class="border-b border-cyan/30 bg-gradient-to-r from-pink/20 via-night-900 to-cyan/20 p-4 text-center"
+      >
+        <h2
+          class="font-heading text-xs font-bold tracking-[0.3em] text-cyan uppercase"
+        >{{t "result.title"}}</h2>
+        <p
+          class="mt-1 animate-flicker font-led text-6xl leading-none text-laser text-glow"
+          data-test-total
+        >
           <Money @amount={{this.result.total}} @approx={{this.approx}} />
         </p>
         <p class="mt-1 text-xs text-white/60">
-          {{t "result.summary" people=this.party.people.length days=this.party.trip.days}}
+          {{t
+            "result.summary"
+            people=this.party.people.length
+            days=this.party.trip.days
+          }}
         </p>
         {{#if this.impossible}}
           <p class="mt-2 text-xs text-blood">{{t "result.someImpossible"}}</p>
@@ -91,20 +103,20 @@ export default class Scoreboard extends Component {
       </div>
 
       <div class="space-y-4 p-4">
-        <ul class="space-y-2">
-          {{#each this.result.people as |result index|}}
-            <PersonResultCard @result={{result}} @index={{index}} />
-          {{/each}}
-        </ul>
-
         {{#if this.result.hints.length}}
           <div data-test-hints>
-            <h3 class="mb-2 font-heading text-sm font-bold tracking-wider text-pink uppercase text-glow">
-              🥋 {{t "hint.title"}}
+            <h3
+              class="mb-2 font-heading text-sm font-bold tracking-wider text-pink uppercase text-glow"
+            >
+              🥋
+              {{t "hint.title"}}
             </h3>
             <ul class="space-y-1.5">
               {{#each this.result.hints as |hint|}}
-                <li class="flex items-start gap-2 rounded-lg border border-pink/30 bg-pink/5 px-3 py-2 text-sm" data-test-hint={{hint.key}}>
+                <li
+                  class="flex items-start gap-2 rounded-lg border border-pink/30 bg-pink/5 px-3 py-2 text-sm"
+                  data-test-hint={{hint.key}}
+                >
                   <span aria-hidden="true">💸</span>
                   <span>{{this.hintText hint}}</span>
                 </li>
@@ -112,6 +124,12 @@ export default class Scoreboard extends Component {
             </ul>
           </div>
         {{/if}}
+
+        <ul class="space-y-2">
+          {{#each this.result.people as |result index|}}
+            <PersonResultCard @result={{result}} @index={{index}} />
+          {{/each}}
+        </ul>
 
         <div class="flex flex-wrap gap-2">
           <button

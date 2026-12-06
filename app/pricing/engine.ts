@@ -121,7 +121,7 @@ export function passPrice(
     price = prices[person.age];
     if (trip.advanceSale && product.advance) why.push('advanceSale');
     if (hasReduced(product, person) && price !== null) {
-      const reduced = (product as SeasonProduct).reduced!.price;
+      const reduced = product.reduced!.price;
 
       if (reduced < price) {
         price = reduced;
@@ -212,7 +212,12 @@ export function optionsFor(
   if (person.age === 'infant') {
     return [
       option('infant', [
-        { key: 'infant', price: 0, confidence: 'confirmed', why: ['infantFree'] },
+        {
+          key: 'infant',
+          price: 0,
+          confidence: 'confirmed',
+          why: ['infantFree'],
+        },
       ]),
     ];
   }
@@ -266,8 +271,9 @@ export function blockedFor(
   season: Season,
 ): Activity[] {
   return person.activities.filter(
-    (activity) => optionsFor({ ...person, activities: [activity] }, trip, season)
-      .length === 0,
+    (activity) =>
+      optionsFor({ ...person, activities: [activity] }, trip, season).length ===
+      0,
   );
 }
 
@@ -424,7 +430,8 @@ export function hints(party: Party, season: Season): Hint[] {
       date: season.advanceSaleUntil,
     });
   }
-  if (party.trip.highSeason) tryIt('lowSeason', withTrip({ highSeason: false }));
+  if (party.trip.highSeason)
+    tryIt('lowSeason', withTrip({ highSeason: false }));
   if (party.trip.days === 1 && !party.trip.saturday) {
     tryIt('saturday', withTrip({ saturday: true }));
   }

@@ -1,0 +1,161 @@
+{
+  "app": {
+    "season": "2026/27 冬シーズン",
+    "tagline": "ユングフラウの料金表に空手チョップ",
+    "intro": "誰が来て、何をしたいかを教えてください。ユングフラウ地方の複雑なパスを解きほぐし、何を買えばいいか、なぜか、いくらかかるかをお知らせします。",
+    "language": "言語",
+    "footer": "ユングフラウ鉄道とは関係ありません。料金は公開された料金表をもとにした目安です。実際の料金は窓口でご確認ください。",
+    "sources": "数字の裏付けとなった調査"
+  },
+  "party": {
+    "title": "誰が来る？",
+    "empty": "まだ誰もいません。下から追加するか、用意されたグループを選んでください。",
+    "preset": {
+      "solo": "ひとり",
+      "couple": "ふたり",
+      "family": "家族"
+    }
+  },
+  "age": {
+    "adult": {
+      "band": "20歳以上",
+      "add": "大人",
+      "name": "大人 {n}"
+    },
+    "youth": {
+      "band": "16-19歳",
+      "add": "ティーン",
+      "name": "ティーン {n}"
+    },
+    "child": {
+      "band": "6-15歳",
+      "add": "子ども",
+      "name": "子ども {n}"
+    },
+    "infant": {
+      "band": "0-5歳",
+      "add": "幼児",
+      "name": "幼児 {n}"
+    }
+  },
+  "person": {
+    "name": "名前",
+    "remove": "削除",
+    "age": "年齢",
+    "wants": "したいこと",
+    "card": "交通カード",
+    "infantFree": "6歳未満は電車・スキー・そりが無料。チケット不要です。"
+  },
+  "activity": {
+    "ski": {
+      "label": "スキー"
+    },
+    "sledge": {
+      "label": "そり"
+    },
+    "hike": {
+      "label": "冬のハイキング"
+    },
+    "joch": {
+      "label": "ユングフラウヨッホ"
+    },
+    "alps": {
+      "label": "他のスキー場"
+    }
+  },
+  "card": {
+    "none": "なし",
+    "halfFare": "半額カード",
+    "ga": "GA",
+    "stp": "スイストラベルパス",
+    "summerPass": "Unlimited Summer Pass 2026"
+  },
+  "trip": {
+    "title": "期間と時期は？",
+    "days": "山で過ごす日数",
+    "season": "シーズン全体",
+    "nDays": "{count, plural, other {#日}}",
+    "when": "時期",
+    "lowSeason": "ローシーズン",
+    "highSeason": "ハイシーズン",
+    "highSeasonDates": "ハイシーズン：{dates}。1日券は週末もハイシーズン料金です。",
+    "saturday": "土曜日",
+    "extras": "料金が変わる条件",
+    "residents": "地域に住んでいる（住民証あり）",
+    "advanceSale": "{date, date, ::MMMMd}までに購入",
+    "cardForAll": "全員の交通カード"
+  },
+  "result": {
+    "title": "お会計",
+    "summary": "{people, plural, =0 {0人} other {#人}}、{days, plural, =0 {シーズン全体} other {#日}}",
+    "taggingAlong": "一緒に来るだけ",
+    "others": "{count, plural, other {ほかに#通り}}",
+    "terms": "注意事項",
+    "officialPage": "公式ページ",
+    "impossible": "これを全部できるパスはありません。",
+    "blocked": "この旅程では不可能：",
+    "noCombo": "一つずつなら可能ですが、全部をカバーするパスはありません。どれかを外すか、日数を変えてください。",
+    "someImpossible": "合うパスがない人がいます。下をご覧ください。",
+    "share": "この結果を共有",
+    "copied": "リンクをコピーしました！",
+    "reset": "やり直す",
+    "see": "見る",
+    "disclaimer": "≈ は推定値です。公式料金はまだ公開されていません。購入前に公式ページをご確認ください。"
+  },
+  "item": {
+    "topTicket": "ユングフラウヨッホ Top Ticket",
+    "jochTicket": "ユングフラウヨッホ乗車券（パスなし）",
+    "infant": "無料（6歳未満）",
+    "nothing": "購入不要"
+  },
+  "why": {
+    "highSeason": "ハイシーズン",
+    "reduced": "交通カードで割引",
+    "advanceSale": "前売り料金",
+    "biggerTier": "長いパスの方が安い",
+    "infantFree": "6歳未満は無料",
+    "jochIncluded": "ユングフラウヨッホ込み",
+    "kidsFree": "このパスなら子ども無料",
+    "saturdayPayer": "子どもの土曜無料の条件を満たす",
+    "saturdayFree": "大人が払えば土曜は無料"
+  },
+  "confidence": {
+    "confirmed": "確認済み",
+    "unconfirmed": "❓ 未確認：オンライン未公開。印刷チラシと窓口の情報です。",
+    "estimate": "≈ 推定：今冬の公式料金はまだ公開されていません。"
+  },
+  "hint": {
+    "title": "節約のカンフー技",
+    "dropActivity": "{name}が{activity}をやめると {saving} 節約",
+    "dropActivityAll": "誰も{activity}に行かなければ {saving} 節約",
+    "advanceSale": "{date, date, ::MMMMd}までに買えば {saving} 節約",
+    "lowSeason": "ハイシーズンを避ければ {saving} 節約",
+    "saturday": "土曜日にすれば子どもは無料： {saving} 節約",
+    "halfFare": "{name}が半額カードを持てば {saving} 節約（カード代は別）",
+    "wholeSeason": "1日券の代わりにシーズンパスで {saving} 節約"
+  },
+  "terms": {
+    "photo": "本人のみ有効、譲渡不可、写真付き。",
+    "residentsCard": "自治体発行の住民証（Einheimischen-Ausweis、約CHF 10、毎年更新）が必要です。",
+    "residentsCounter": "オンライン販売なし：インターラーケンのホテル・メトロポールやインターラーケン・オスト駅など、ユングフラウ鉄道の窓口でお尋ねください。",
+    "residentsUnpublished": "料金はオンラインで公開されておらず、ユングフラウ鉄道の印刷チラシによるものです。",
+    "alpsResorts": "アーデルボーデン・レンク、アレッチ・アレーナ、エンゲルベルク・ティトリスでも有効。提携7スキー場で各3日利用可。",
+    "alpsAnnual": "夏を含め一年中有効。",
+    "noRefundWeather": "悪天候、雪不足、運休による払い戻しはありません。",
+    "highSeasonAdults": "ハイシーズン料金は大人のみ。ティーンと子どもは冬中通常料金です。",
+    "schilthornUphill": "1日券・2日券はシルトホルンでは上りのみ有効。それ以外は追加料金。",
+    "swissPassCard": "オンライン購入ならSwissPassカード、または現地で受け取るKeyCardに読み込まれます。",
+    "cancelDayBefore": "利用開始前日の23:59まで無料キャンセル可。",
+    "noSkiing": "スキー不可：そり・ハイキング用パスではゲレンデに入れません。",
+    "bussalp2Days": "ブッサルプ行きバスは2日券から。",
+    "noFamilyCard": "ジュニアカード、孫カード、スイスファミリーカードは使えません。",
+    "nightRun": "夜のそりコースでは18:45以降無効（割引の夜間券あり）。",
+    "noCommuting": "レジャー専用：通勤・通学には使えません（不正利用はCHF 200）。",
+    "showCard": "割引料金の場合、車内で半額カード・GA・Summer Passを提示してください。",
+    "familyCardOk": "ジュニアカード、孫カード、スイスファミリーカードが使えます。",
+    "travelPricesOld": "料金は2026年12月12日までのもの。冬の料金は変わる可能性があります。",
+    "noBussalp": "ブッサルプ、ヴァルトシュピッツ、グローセ・シャイデック行きバスは含まれません。",
+    "boats": "トゥーン湖とブリエンツ湖の電車・リフト・船も含みます。",
+    "jochKidsFree": "16歳未満は接続券でユングフラウヨッホまで無料。"
+  }
+}

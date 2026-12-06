@@ -4,8 +4,8 @@
   "compilerOptions": {
     "allowJs": true,
     "paths": {
-      "kung-fare/tests/*": ["./tests/*"],
-      "kung-fare/*": ["./app/*"],
+      "jungfrau-kung-fare/tests/*": ["./tests/*"],
+      "jungfrau-kung-fare/*": ["./app/*"],
       "*": ["./types/*"]
     },
     "types": [
