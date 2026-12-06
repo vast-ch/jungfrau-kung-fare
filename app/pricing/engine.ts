@@ -450,9 +450,6 @@ export function hints(party: Party, season: Season): Hint[] {
     );
   }
 
-  // A whole season can be cheaper than many days
-  if (party.trip.days >= 5) tryIt('wholeSeason', withTrip({ days: 0 }));
-
   return found.sort((a, b) => b.saving - a.saving).slice(0, 6);
 }
 

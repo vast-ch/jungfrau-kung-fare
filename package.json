@@ -28,8 +28,10 @@
     "lint:js:fix": "eslint . --fix",
     "lint:types": "ember-tsc --noEmit",
     "start": "vite",
-    "test": "vite build --mode development && testem ci --port 0",
-    "screenshot": "node scripts/screenshot.mjs"
+    "test": "pnpm test:pricing && pnpm test:app",
+    "screenshot": "node scripts/screenshot.mjs",
+    "test:pricing": "node --test 'tests/pricing/*.test.ts'",
+    "test:app": "vite build --mode development && testem ci --port 0"
   },
   "devDependencies": {
     "@babel/core": "^7.29.13",
@@ -49,12 +51,14 @@
     "@fontsource-variable/space-grotesk": "^5.3.1",
     "@fontsource/monoton": "^5.3.1",
     "@fontsource/vt323": "^5.3.1",
+    "@formatjs/icu-messageformat-parser": "^3.5.23",
     "@glimmer/component": "^2.2.1",
     "@glint/ember-tsc": "^1.14.3",
     "@glint/template": "^1.11.1",
     "@glint/tsserver-plugin": "^2.7.16",
     "@rollup/plugin-babel": "^7.1.0",
     "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^24.19.4",
     "@types/qunit": "^2.19.14",
     "@warp-drive/core": "~5.9.1",
     "@warp-drive/ember": "~5.9.1",

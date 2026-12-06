@@ -131,8 +131,7 @@
     "advanceSale": "{date, date, ::MMMMd}までに買えば {saving} 節約",
     "lowSeason": "ハイシーズンを避ければ {saving} 節約",
     "saturday": "土曜日にすれば子どもは無料： {saving} 節約",
-    "halfFare": "{name}が半額カードを持てば {saving} 節約（カード代は別）",
-    "wholeSeason": "1日券の代わりにシーズンパスで {saving} 節約"
+    "halfFare": "{name}が半額カードを持てば {saving} 節約（カード代は別）"
   },
   "terms": {
     "photo": "本人のみ有効、譲渡不可、写真付き。",

@@ -131,8 +131,7 @@
     "advanceSale": "Achète avant le {date, date, ::dMMMM} : {saving} d’économie",
     "lowSeason": "Viens hors haute saison : {saving} d’économie",
     "saturday": "Choisis un samedi, les enfants skient gratis : {saving} d’économie",
-    "halfFare": "{name} avec le demi-tarif : {saving} d’économie (la carte elle-même est payante)",
-    "wholeSeason": "Abonnements de saison plutôt que cartes journalières : {saving} d’économie"
+    "halfFare": "{name} avec le demi-tarif : {saving} d’économie (la carte elle-même est payante)"
   },
   "terms": {
     "photo": "Personnel et non transmissible, avec photo.",

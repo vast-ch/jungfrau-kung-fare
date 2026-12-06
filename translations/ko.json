@@ -131,8 +131,7 @@
     "advanceSale": "{date, date, ::MMMMd}까지 사면 {saving} 절약",
     "lowSeason": "성수기를 피하면 {saving} 절약",
     "saturday": "토요일로 하면 어린이 무료: {saving} 절약",
-    "halfFare": "{name}이(가) 반액 카드가 있으면 {saving} 절약 (카드 비용 별도)",
-    "wholeSeason": "1일권 대신 시즌 패스로 {saving} 절약"
+    "halfFare": "{name}이(가) 반액 카드가 있으면 {saving} 절약 (카드 비용 별도)"
   },
   "terms": {
     "photo": "본인 전용, 양도 불가, 사진 부착.",

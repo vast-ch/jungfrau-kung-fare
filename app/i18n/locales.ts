@@ -25,11 +25,6 @@ export const LOCALES: Locale[] = [
 
 export const DEFAULT_LOCALE = 'en';
 
-const files = import.meta.glob<Record<string, unknown>>(
-  '../../translations/*.json',
-  { eager: true, import: 'default' },
-);
-
 /** { a: { b: 'x' } } -> { 'a.b': 'x' }: ember-intl looks words up by the
  * whole key (its own build would flatten them; we load the JSON ourselves). */
 export function flatten(
@@ -47,17 +42,6 @@ export function flatten(
 
   return out;
 }
-
-/** Every language's words, by code. */
-export const TRANSLATIONS: Record<
-  string,
-  Record<string, string>
-> = Object.fromEntries(
-  Object.entries(files).map(([path, messages]) => [
-    path.replace(/^.*\/(.+)\.json$/, '$1'),
-    flatten(messages),
-  ]),
-);
 
 /** The best of our languages for a browser's list (`navigator.languages`). */
 export function pickLocale(wanted: readonly string[]): string {

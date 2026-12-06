@@ -131,8 +131,7 @@
     "advanceSale": "Kauf bis {date, date, ::dMMMM}: spart {saving}",
     "lowSeason": "Ausserhalb der Hochsaison kommen: spart {saving}",
     "saturday": "Nimm einen Samstag, Kinder fahren gratis: spart {saving}",
-    "halfFare": "{name} mit Halbtax: spart {saving} (das Halbtax selbst kostet extra)",
-    "wholeSeason": "Saisonabos statt Tageskarten: spart {saving}"
+    "halfFare": "{name} mit Halbtax: spart {saving} (das Halbtax selbst kostet extra)"
   },
   "terms": {
     "photo": "Persönlich und nicht übertragbar, mit Foto.",

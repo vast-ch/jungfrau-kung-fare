@@ -1,16 +1,24 @@
 import Service, { service } from '@ember/service';
 import { tracked } from '@glimmer/tracking';
 
-import {
-  LOCALES,
-  TRANSLATIONS,
-  localeOf,
-  pickLocale,
-} from '../i18n/locales.ts';
+import { flatten, LOCALES, localeOf, pickLocale } from '../i18n/locales.ts';
 
 import type IntlService from 'ember-intl/services/intl';
 
-const KEY = 'kung-fare:locale';
+const KEY = 'jungfrau-kung-fare:locale';
+
+// Every language's words, by code: translations/<code>.json, all in the
+// bundle (a few kB each)
+const files = import.meta.glob<Record<string, unknown>>(
+  '../../translations/*.json',
+  { eager: true, import: 'default' },
+);
+const TRANSLATIONS = Object.fromEntries(
+  Object.entries(files).map(([path, messages]) => [
+    path.replace(/^.*\/(.+)\.json$/, '$1'),
+    flatten(messages),
+  ]),
+);
 
 /**
  * The language: `?lang=` in the URL, else the one picked last time, else the

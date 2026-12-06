@@ -20,7 +20,10 @@
 
     <script type="module">
       import { start } from './test-helper';
-      import.meta.glob('./**/*.{js,ts,gjs,gts}', { eager: true });
+      // tests/pricing runs in Node (pnpm test:pricing), not here
+      import.meta.glob(['./**/*.{js,ts,gjs,gts}', '!./pricing/**'], {
+        eager: true,
+      });
       start();
     </script>
   </body>

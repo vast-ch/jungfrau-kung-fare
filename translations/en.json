@@ -131,8 +131,7 @@
     "advanceSale": "Buy by {date, date, ::dMMMM}: save {saving}",
     "lowSeason": "Come outside the high season: save {saving}",
     "saturday": "Make it a Saturday, kids ski free: save {saving}",
-    "halfFare": "{name} with a Half Fare card: save {saving} (the card itself costs extra)",
-    "wholeSeason": "Season passes instead of day passes: save {saving}"
+    "halfFare": "{name} with a Half Fare card: save {saving} (the card itself costs extra)"
   },
   "terms": {
     "photo": "Personal and non-transferable, with a photo.",

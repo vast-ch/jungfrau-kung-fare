@@ -101,6 +101,14 @@ export default defineConfig([
     },
   },
   /**
+   * The pricing tests run in Node: node:test's test() returns a promise
+   * that the runner awaits
+   */
+  {
+    files: ['tests/pricing/**/*.ts'],
+    rules: { '@typescript-eslint/no-floating-promises': 'off' },
+  },
+  /**
    * CJS node files
    */
   {

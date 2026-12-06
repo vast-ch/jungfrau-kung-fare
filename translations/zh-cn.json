@@ -131,8 +131,7 @@
     "advanceSale": "{date, date, ::MMMMd}前购买：省 {saving}",
     "lowSeason": "避开旺季：省 {saving}",
     "saturday": "选星期六，孩子免费滑雪：省 {saving}",
-    "halfFare": "{name}办半价卡：省 {saving}（卡本身另付费）",
-    "wholeSeason": "用季票代替日票：省 {saving}"
+    "halfFare": "{name}办半价卡：省 {saving}（卡本身另付费）"
   },
   "terms": {
     "photo": "限本人使用，不可转让，需照片。",

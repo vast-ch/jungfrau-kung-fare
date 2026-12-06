@@ -131,8 +131,7 @@
     "advanceSale": "Compra entro il {date, date, ::dMMMM}: risparmi {saving}",
     "lowSeason": "Vieni fuori dall’alta stagione: risparmi {saving}",
     "saturday": "Scegli un sabato, i bambini sciano gratis: risparmi {saving}",
-    "halfFare": "{name} con il metà-prezzo: risparmi {saving} (la carta stessa si paga a parte)",
-    "wholeSeason": "Abbonamenti stagionali invece dei giornalieri: risparmi {saving}"
+    "halfFare": "{name} con il metà-prezzo: risparmi {saving} (la carta stessa si paga a parte)"
   },
   "terms": {
     "photo": "Personale e non trasferibile, con foto.",
