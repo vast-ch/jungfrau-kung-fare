@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- **Online** at https://vast-ch.github.io/jungfrau-kung-fare/: every push
+  to `main` tests, builds and publishes to GitHub Pages.
+
 ## v0.1.0 - 2026-12-07
 
 The first version: the Jungfrau Region winter 2026/27 passes untangled.

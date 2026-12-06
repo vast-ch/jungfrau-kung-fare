@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "Jungfrau Kung Fare: karate-chops the Jungfrau Region pass prices into one clear answer per person.",
-  "repository": "",
+  "repository": "github:vast-ch/jungfrau-kung-fare",
   "license": "MIT",
   "author": "Michal Bryxí",
   "exports": {
@@ -102,5 +102,6 @@
     "edition": "octane"
   },
   "type": "module",
-  "packageManager": "pnpm@10.26.2"
+  "packageManager": "pnpm@10.26.2",
+  "homepage": "https://vast-ch.github.io/jungfrau-kung-fare/"
 }

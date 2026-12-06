@@ -2,6 +2,8 @@
 
 **Karate-chop the Jungfrau price list.**
 
+Live at **https://vast-ch.github.io/jungfrau-kung-fare/**
+
 The Jungfrau Region sells a dozen passes, each with its own age bands, day
 tiers, seasons, discount cards, add-ons and small print. Jungfrau Kung Fare
 asks a family who's coming and what each of them wants to do, then tells them
@@ -94,6 +96,19 @@ pnpm test:app             # the app, QUnit in headless Chrome
 pnpm lint                 # ESLint, Prettier, Stylelint, template lint, types
 pnpm build                # dist/
 pnpm screenshot <url> <out.png> [width] [height]   # with the installed Chrome
+```
+
+## Deploy
+
+Every push to `main` runs `.github/workflows/pages.yml`: it tests, builds
+with `BASE_PATH=/jungfrau-kung-fare/` (Vite's `base`) and publishes `dist`
+to GitHub Pages. `.github/workflows/ci.yml` lints and tests pull requests.
+To try the Pages build locally:
+
+```sh
+BASE_PATH=/jungfrau-kung-fare/ pnpm build
+mkdir -p /tmp/pages && cp -R dist /tmp/pages/jungfrau-kung-fare
+python3 -m http.server -d /tmp/pages   # http://localhost:8000/jungfrau-kung-fare/
 ```
 
 ## Project layout
