@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- **Screenshots** in the README: three phones with a sample family.
+  `pnpm screenshot` with no arguments makes them again.
+
 ## v0.2.0 - 2026-12-07
 
 - **Online** at https://vast-ch.github.io/jungfrau-kung-fare/: every push

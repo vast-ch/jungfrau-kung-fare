@@ -86,3 +86,5 @@ the layout.
 - Look at the change in the browser, desktop and phone width:
   `pnpm screenshot "http://localhost:4200/?who=A-S.A-HJ-h.C-L.I-S&trip=3.a" out.png 390 844`
   (uses the installed Chrome). Screenshots for the user go to `~/Downloads`.
+- After a visible change, `pnpm screenshot` (no arguments) remakes the
+  README picture `docs/screenshots.jpg`; commit it with the change.

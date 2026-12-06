@@ -13,6 +13,15 @@ skips the Jungfraujoch: save CHF 63").
 
 For now it covers **winter 2026/27**. Summer and later seasons are planned.
 
+## Screenshots
+
+![Three phones on a neon night sky showing Jungfrau Kung Fare: who's coming, the bill with its savings hints, and the trip options in Japanese](docs/screenshots.jpg)
+
+A family of four for three days: Mum skis, Dad hikes and goes up the
+Jungfraujoch with his Half Fare card, Mia sledges, and Leo (under 6)
+skis for free. [Try it](https://vast-ch.github.io/jungfrau-kung-fare/?who=A-S.A-HJ-h.C-L.I-S&trip=3.a&names=Mum,Dad,Mia,Leo).
+`pnpm screenshot` makes the picture again.
+
 ## How it works
 
 1. **Who's coming?** Add people with one click each (adult, teen, kid,
@@ -98,7 +107,8 @@ pnpm test:pricing         # the engine only, in Node: well under a second
 pnpm test:app             # the app, QUnit in headless Chrome
 pnpm lint                 # ESLint, Prettier, Stylelint, template lint, types
 pnpm build                # dist/
-pnpm screenshot <url> <out.png> [width] [height]   # with the installed Chrome
+pnpm screenshot           # docs/screenshots.jpg: three phones, a sample family
+pnpm screenshot <url> <out.png> [width] [height]   # one page, installed Chrome
 ```
 
 ## Deploy
