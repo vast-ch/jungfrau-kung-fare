@@ -1,0 +1,131 @@
+{
+  "app": {
+    "season": "Winter 2026/27",
+    "tagline": "Karate-chop the price list",
+    "intro": "Tell us who's coming and what they want to do. We untangle the Jungfrau Region passes and tell you what to buy, why, and what it costs, for each of you and all together.",
+    "language": "Language",
+    "footer": "Not affiliated with the Jungfraubahnen. Prices are our best effort from the published price lists; the official price is what you pay at the counter.",
+    "sources": "The research behind the numbers"
+  },
+  "party": {
+    "title": "Who's coming?",
+    "empty": "Nobody yet. Add someone below, or pick a ready-made party.",
+    "preset": { "solo": "Solo", "couple": "Couple", "family": "Family" }
+  },
+  "age": {
+    "adult": { "band": "20+", "add": "Adult", "name": "Adult {n}" },
+    "youth": { "band": "16-19", "add": "Teen", "name": "Teen {n}" },
+    "child": { "band": "6-15", "add": "Kid", "name": "Kid {n}" },
+    "infant": { "band": "0-5", "add": "Little one", "name": "Little one {n}" }
+  },
+  "person": {
+    "name": "Name",
+    "remove": "Remove",
+    "age": "Age",
+    "wants": "Wants to",
+    "card": "Travel card",
+    "infantFree": "Under 6 ride, ski and sledge for free. No ticket needed."
+  },
+  "activity": {
+    "ski": { "label": "Ski" },
+    "sledge": { "label": "Sledge" },
+    "hike": { "label": "Winter hike" },
+    "joch": { "label": "Jungfraujoch" },
+    "alps": { "label": "Other ski resorts" }
+  },
+  "card": {
+    "none": "None",
+    "halfFare": "Half Fare",
+    "ga": "GA",
+    "stp": "Swiss Travel Pass",
+    "summerPass": "Unlimited Summer Pass 2026"
+  },
+  "trip": {
+    "title": "How long, and when?",
+    "days": "Days on the mountain",
+    "season": "Whole season",
+    "nDays": "{count, plural, one {# day} other {# days}}",
+    "when": "When",
+    "lowSeason": "Low season",
+    "highSeason": "High season",
+    "highSeasonDates": "High season: {dates}. Weekends count as high season for day passes.",
+    "saturday": "It's a Saturday",
+    "extras": "Things that change the price",
+    "residents": "We live in the region (Einheimischen-Ausweis)",
+    "advanceSale": "Buying by {date, date, ::dMMMM}",
+    "cardForAll": "Travel card for everyone"
+  },
+  "result": {
+    "title": "The bill",
+    "summary": "{people, plural, =0 {nobody} one {# person} other {# people}}, {days, plural, =0 {the whole season} one {# day} other {# days}}",
+    "taggingAlong": "Just tagging along",
+    "others": "{count, plural, one {# other way} other {# other ways}}",
+    "terms": "The small print",
+    "officialPage": "Official page",
+    "impossible": "No pass does all of this.",
+    "blocked": "Not possible on this trip:",
+    "noCombo": "Each wish works on its own, but no single pass does them all. Drop one, or change the days.",
+    "someImpossible": "Someone's wishes can't be bought as one pass: see below.",
+    "share": "Share this deal",
+    "copied": "Link copied!",
+    "reset": "Start over",
+    "see": "See",
+    "disclaimer": "≈ marks an estimate: no official price is published yet. Check the official page before you buy."
+  },
+  "item": {
+    "topTicket": "Jungfraujoch Top Ticket",
+    "jochTicket": "Jungfraujoch ticket, no pass",
+    "infant": "Free, under 6",
+    "nothing": "Nothing to buy"
+  },
+  "why": {
+    "highSeason": "high season",
+    "reduced": "reduced with your travel card",
+    "advanceSale": "advance sale price",
+    "biggerTier": "a longer pass is cheaper here",
+    "infantFree": "under 6: free",
+    "jochIncluded": "Jungfraujoch included",
+    "kidsFree": "free for kids with this pass",
+    "saturdayPayer": "pays for the kids' free Saturday",
+    "saturdayFree": "free on Saturday with a paying adult"
+  },
+  "confidence": {
+    "confirmed": "Confirmed",
+    "unconfirmed": "❓ Not confirmed: not published online, from the printed flyer and the ticket counter.",
+    "estimate": "≈ Estimate: the official price for this winter isn't published yet."
+  },
+  "hint": {
+    "title": "Kung-fu moves to save",
+    "dropActivity": "{name} skips {activity}: save {saving}",
+    "dropActivityAll": "Nobody goes for {activity}: save {saving}",
+    "advanceSale": "Buy by {date, date, ::dMMMM}: save {saving}",
+    "lowSeason": "Come outside the high season: save {saving}",
+    "saturday": "Make it a Saturday, kids ski free: save {saving}",
+    "halfFare": "{name} with a Half Fare card: save {saving} (the card itself costs extra)",
+    "wholeSeason": "Season passes instead of day passes: save {saving}"
+  },
+  "terms": {
+    "photo": "Personal and non-transferable, with a photo.",
+    "residentsCard": "Only with the Einheimischen-Ausweis, the residents' card from your Gemeinde (about CHF 10, renewed every year).",
+    "residentsCounter": "Not sold online: ask at a Jungfraubahnen ticket counter, e.g. Hotel Metropole in Interlaken or Interlaken Ost.",
+    "residentsUnpublished": "The price isn't published anywhere online; it's from the printed Jungfraubahnen flyer.",
+    "alpsResorts": "Also skis Adelboden-Lenk, Aletsch Arena and Engelberg-Titlis, plus 3 days in each of 7 partner resorts.",
+    "alpsAnnual": "Valid all year, summer included.",
+    "noRefundWeather": "No refund for bad weather, too little snow or closed lifts.",
+    "highSeasonAdults": "High season prices are for adults only; teens and kids pay the normal price all winter.",
+    "schilthornUphill": "1- and 2-day passes are valid only uphill on the Schilthorn; the rest costs a surcharge.",
+    "swissPassCard": "Bought online, it loads onto your SwissPass card or a KeyCard you pick up on site.",
+    "cancelDayBefore": "Free cancellation until 23:59 the day before the first day.",
+    "noSkiing": "No skiing: a sledging or hiking pass won't get you on the pistes.",
+    "bussalp2Days": "The Bussalp bus only from the 2-day pass on.",
+    "noFamilyCard": "The Junior and Children's Co-Travelcard and the Swiss Family Card are not valid.",
+    "nightRun": "Not valid after 18:45 for the night sledge run (there's a discounted evening ticket).",
+    "noCommuting": "Leisure only: not for commuting to work or school (misuse costs CHF 200).",
+    "showCard": "With the reduced price, carry your Half Fare card, GA or Summer Pass on the train.",
+    "familyCardOk": "The Junior and Children's Co-Travelcard and the Swiss Family Card are valid with it.",
+    "travelPricesOld": "Prices published until 12.12.2026 only; the winter price may differ.",
+    "noBussalp": "The Bussalp, Waldspitz and Grosse Scheidegg buses aren't included.",
+    "boats": "Also the trains, lifts and boats on Lake Thun and Lake Brienz.",
+    "jochKidsFree": "Kids under 16 ride the Jungfraujoch connecting ticket for free."
+  }
+}

@@ -1,15 +1,12 @@
-import { useLegacyStore } from '@warp-drive/legacy';
+import { useRecommendedStore } from '@warp-drive/core';
 import { JSONAPICache } from '@warp-drive/json-api';
 
-const Store = useLegacyStore({
-  linksMode: false,
+// Not used by the calculator yet: the price lists are typed modules in
+// app/pricing/seasons. Here for when a season's prices come from a JSON:API
+// document instead (see README, "Adding a season").
+const Store = useRecommendedStore({
   cache: JSONAPICache,
-  handlers: [
-    // -- your handlers here
-  ],
-  schemas: [
-    // -- your schemas here
-  ],
+  schemas: [],
 });
 
 type Store = InstanceType<typeof Store>;

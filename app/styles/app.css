@@ -1,1 +1,156 @@
-/* Ember supports plain CSS out of the box. More info: https://cli.emberjs.com/release/advanced-use/stylesheets/ */
+@import 'tailwindcss';
+@import '@fontsource/monoton';
+@import '@fontsource-variable/orbitron';
+@import '@fontsource/vt323';
+@import '@fontsource-variable/space-grotesk';
+
+/*
+ * 1985 called, it wants its price list back. Neon on a night sky, a chrome
+ * title, a sun sinking into a laser grid. Style with Tailwind classes on the
+ * elements; this file is only the theme, the backdrop and a few utilities.
+ */
+
+@theme {
+  --color-night-950: #05010f;
+  --color-night-900: #0b0420;
+  --color-night-800: #160935;
+  --color-night-700: #24104f;
+  --color-night-600: #3a1a73;
+  --color-pink: #ff2bd6;
+  --color-pink-soft: #ff8fe9;
+  --color-cyan: #22f3ff;
+  --color-cyan-soft: #a5fbff;
+  --color-laser: #39ff14;
+  --color-sunset: #ff7a18;
+  --color-gold: #ffe600;
+  --color-blood: #ff3355;
+
+  --font-display: 'Monoton', 'Orbitron Variable', system-ui, sans-serif;
+  --font-heading: 'Orbitron Variable', system-ui, sans-serif;
+  --font-sans:
+    'Space Grotesk Variable', system-ui, -apple-system, 'Segoe UI', 'Noto Sans',
+    'Noto Sans Devanagari', 'Noto Sans Arabic', 'Hiragino Sans',
+    'Apple SD Gothic Neo', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-led: 'VT323', ui-monospace, monospace;
+
+  --animate-grid: grid-scroll 1.6s linear infinite;
+  --animate-flicker: flicker 6s linear infinite;
+
+  @keyframes grid-scroll {
+    to {
+      background-position: 0 4rem;
+    }
+  }
+
+  @keyframes flicker {
+    0%,
+    92%,
+    100% {
+      opacity: 1;
+    }
+    93% {
+      opacity: 0.6;
+    }
+    94% {
+      opacity: 1;
+    }
+    96% {
+      opacity: 0.75;
+    }
+  }
+}
+
+html {
+  background: var(--color-night-950);
+  color-scheme: dark;
+}
+
+/* Scripts without a Latin display face read better in the plain sans */
+:lang(ar) .font-heading,
+:lang(hi) .font-heading,
+:lang(ja) .font-heading,
+:lang(ko) .font-heading,
+:lang(zh-cn) .font-heading {
+  font-family: var(--font-sans);
+  letter-spacing: 0;
+}
+
+/* The chrome of an 80s movie title */
+@utility chrome {
+  background: linear-gradient(
+    180deg,
+    #e9f9ff 0%,
+    #8fd9ff 38%,
+    #1b2a6b 50%,
+    #ff9df0 52%,
+    #fff 70%,
+    #ff2bd6 100%
+  );
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 0 0.35rem rgb(255 43 214 / 0.65))
+    drop-shadow(0 2px 0 #2a0b4f);
+}
+
+@utility glow-pink {
+  box-shadow:
+    0 0 0.5rem rgb(255 43 214 / 0.55),
+    inset 0 0 0.75rem rgb(255 43 214 / 0.2);
+}
+
+@utility glow-cyan {
+  box-shadow:
+    0 0 0.5rem rgb(34 243 255 / 0.5),
+    inset 0 0 0.75rem rgb(34 243 255 / 0.15);
+}
+
+@utility text-glow {
+  text-shadow:
+    0 0 0.4rem currentColor,
+    0 0 1.2rem currentColor;
+}
+
+/* The sun: a gradient disc cut into stripes towards the horizon */
+@utility synth-sun {
+  background: linear-gradient(180deg, #ffe600 0%, #ff7a18 45%, #ff2bd6 100%);
+  mask-image: linear-gradient(
+    180deg,
+    #000 0 52%,
+    transparent 52% 55%,
+    #000 55% 63%,
+    transparent 63% 67%,
+    #000 67% 74%,
+    transparent 74% 79%,
+    #000 79% 85%,
+    transparent 85% 91%,
+    #000 91%
+  );
+}
+
+/* The laser grid, in perspective under the horizon */
+@utility synth-grid {
+  background-image:
+    linear-gradient(to right, rgb(255 43 214 / 0.7) 2px, transparent 2px),
+    linear-gradient(to bottom, rgb(255 43 214 / 0.7) 2px, transparent 2px);
+  background-size: 4rem 4rem;
+  transform: perspective(14rem) rotateX(62deg);
+  transform-origin: top center;
+}
+
+/* Old TV lines over everything; they don't catch the clicks */
+@utility scanlines {
+  background: repeating-linear-gradient(
+    180deg,
+    rgb(0 0 0 / 0) 0 2px,
+    rgb(0 0 0 / 0.18) 2px 3px
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,26 @@
+import type { TOC } from '@ember/component/template-only';
+
+// A box of the form or the scoreboard, with an arcade-style level badge
+const Panel: TOC<{
+  Args: { level?: string; title: string };
+  Element: HTMLElement;
+  Blocks: { default: []; aside: [] };
+}> = <template>
+  <section
+    class="relative rounded-2xl border border-pink/40 bg-night-900/80 p-4 shadow-[0_0_2rem_rgb(255_43_214/0.15)] backdrop-blur-sm sm:p-6"
+    ...attributes
+  >
+    <header class="mb-4 flex flex-wrap items-baseline justify-between gap-2">
+      <h2 class="flex items-baseline gap-3 font-heading text-lg font-bold tracking-wider text-cyan uppercase text-glow sm:text-xl">
+        {{#if @level}}
+          <span class="font-led text-2xl text-gold normal-case">{{@level}}</span>
+        {{/if}}
+        {{@title}}
+      </h2>
+      {{yield to="aside"}}
+    </header>
+    {{yield}}
+  </section>
+</template>;
+
+export default Panel;

@@ -1,29 +1,22 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en" class="h-full">
   <head>
-    <meta charset="utf-8">
-    <title>KungFare</title>
-    <meta name="description" content="">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    {{content-for "head"}}
-
-    <link integrity="" rel="stylesheet" href="/@embroider/virtual/vendor.css">
-    <link integrity="" rel="stylesheet" href="/@embroider/virtual/app.css">
-
-    {{content-for "head-footer"}}
+    <meta charset="utf-8" />
+    <title>Kung Fare</title>
+    <meta
+      name="description"
+      content="Kung Fare untangles the Jungfrau Region pass prices: tell it who is coming and what they want to do, it tells you what to buy and what it costs."
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0420" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   </head>
-  <body>
-    {{content-for "body"}}
-
-    <script src="/@embroider/virtual/vendor.js"></script>
+  <body class="min-h-full">
     <script type="module">
-      import Application from './app/app';
-      import environment from './app/config/environment';
+      import Application from './app/app.ts';
+      import environment from './app/config/environment.ts';
 
       Application.create(environment.APP);
     </script>
-
-    {{content-for "body-footer"}}
   </body>
 </html>
