@@ -36,7 +36,7 @@ export default class PartyBuilder extends Component {
       </:aside>
       <:default>
         <ul class="grid gap-3 xl:grid-cols-2" data-test-people>
-          {{#each this.party.people as |person index|}}
+          {{#each this.party.people key="id" as |person index|}}
             <PersonEditor @person={{person}} @index={{index}} />
           {{else}}
             <li

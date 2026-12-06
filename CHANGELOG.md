@@ -4,6 +4,8 @@
 
 - **Online** at https://vast-ch.github.io/jungfrau-kung-fare/: every push
   to `main` tests, builds and publishes to GitHub Pages.
+- **Fixed:** typing a person's name no longer loses the focus after the
+  first letter.
 
 ## v0.1.0 - 2026-12-07
 

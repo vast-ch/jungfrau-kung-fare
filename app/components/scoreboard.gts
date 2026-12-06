@@ -126,7 +126,7 @@ export default class Scoreboard extends Component {
         {{/if}}
 
         <ul class="space-y-2">
-          {{#each this.result.people as |result index|}}
+          {{#each this.result.people key="person.id" as |result index|}}
             <PersonResultCard @result={{result}} @index={{index}} />
           {{/each}}
         </ul>

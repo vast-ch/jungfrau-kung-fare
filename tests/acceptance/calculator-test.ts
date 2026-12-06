@@ -1,4 +1,4 @@
-import { click, fillIn, visit } from '@ember/test-helpers';
+import { click, fillIn, typeIn, visit } from '@ember/test-helpers';
 import { module, test } from 'qunit';
 
 import { setupApplicationTest } from 'jungfrau-kung-fare/tests/helpers';
@@ -84,6 +84,22 @@ module('Acceptance | the calculator', function (hooks) {
     await click('[data-test-preset="family"]');
 
     assert.dom('[data-test-person]').exists({ count: 4 });
+  });
+
+  test('typing a name keeps the focus in its field', async function (assert) {
+    await visit('/');
+    await click('[data-test-add="child"]');
+
+    const input = document.querySelector<HTMLInputElement>(
+      '[data-test-person="p2"] input',
+    )!;
+
+    input.focus();
+    await typeIn(input, 'Míša');
+
+    assert.strictEqual(document.activeElement, input, 'the same field');
+    assert.dom(input).hasValue('Míša');
+    assert.dom('[data-test-result="p2"]').includesText('Míša');
   });
 
   test('the party is in the URL', async function (assert) {
