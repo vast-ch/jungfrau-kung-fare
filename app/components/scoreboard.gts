@@ -1,6 +1,6 @@
 import Component from '@glimmer/component';
 import { tracked } from '@glimmer/tracking';
-import { on } from '@ember/modifier';
+import { Button } from 'frontile';
 import { service } from '@ember/service';
 import { t } from 'ember-intl';
 
@@ -132,22 +132,18 @@ export default class Scoreboard extends Component {
         </ul>
 
         <div class="flex flex-wrap gap-2">
-          <button
-            type="button"
-            class="flex-1 cursor-pointer rounded-lg border-2 border-pink bg-pink/20 px-4 py-2.5 font-heading text-sm font-bold tracking-wider text-white uppercase transition hover:bg-pink/40 hover:glow-pink active:scale-95"
-            data-test-share
-            {{on "click" this.share}}
-          >
-            {{if this.copied (t "result.copied") (t "result.share")}}
-          </button>
-          <button
-            type="button"
-            class="cursor-pointer rounded-lg border border-white/20 px-4 py-2.5 text-sm text-white/70 transition hover:border-white/50 hover:text-white"
+          <div class="grid flex-1">
+            <Button @color="primary" @onPress={{this.share}} data-test-share>
+              {{if this.copied (t "result.copied") (t "result.share")}}
+            </Button>
+          </div>
+          <Button
+            @variant="outline"
+            @onPress={{this.party.reset}}
             data-test-reset
-            {{on "click" this.party.reset}}
           >
             {{t "result.reset"}}
-          </button>
+          </Button>
         </div>
 
         <p class="text-[0.7rem] leading-snug text-white/60">

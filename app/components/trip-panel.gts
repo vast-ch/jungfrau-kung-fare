@@ -3,7 +3,8 @@ import { concat, fn, hash } from '@ember/helper';
 import { service } from '@ember/service';
 import { t } from 'ember-intl';
 
-import Chip from './chip.gts';
+import { ToggleButton } from 'frontile';
+
 import Panel from './panel.gts';
 import { CARD_ICON } from './labels.ts';
 import { CARDS } from '../pricing/types.ts';
@@ -52,31 +53,32 @@ export default class TripPanel extends Component {
             aria-label={{t "trip.days"}}
           >
             {{#each this.dayChoices as |days|}}
-              <Chip
-                @pressed={{eq this.party.trip.days days}}
-                @tone="cyan"
-                @onClick={{fn this.party.setTrip (hash days=days)}}
-                class="min-w-12 justify-center font-led text-xl"
+              <ToggleButton
+                @isSelected={{eq this.party.trip.days days}}
+                @color="secondary"
+                @onChange={{fn this.party.setTrip (hash days=days)}}
                 data-test-days={{days}}
-              >{{days}}</Chip>
+              ><span
+                  class="font-led text-xl leading-none"
+                >{{days}}</span></ToggleButton>
             {{/each}}
-            <Chip
-              @pressed={{eq this.party.trip.days 0}}
-              @tone="cyan"
-              @onClick={{fn this.party.setTrip (hash days=0)}}
+            <ToggleButton
+              @isSelected={{eq this.party.trip.days 0}}
+              @color="secondary"
+              @onChange={{fn this.party.setTrip (hash days=0)}}
               data-test-days="0"
-            >{{t "trip.season"}}</Chip>
+            >{{t "trip.season"}}</ToggleButton>
             {{#if this.isMany}}
-              <Chip
-                @pressed={{true}}
-                @tone="cyan"
-                @onClick={{fn
+              <ToggleButton
+                @isSelected={{true}}
+                @color="secondary"
+                @onChange={{fn
                   this.party.setTrip
                   (hash days=this.party.trip.days)
                 }}
               >
                 {{t "trip.nDays" count=this.party.trip.days}}
-              </Chip>
+              </ToggleButton>
             {{/if}}
           </div>
         </div>
@@ -91,18 +93,18 @@ export default class TripPanel extends Component {
               role="group"
               aria-label={{t "trip.when"}}
             >
-              <Chip
-                @pressed={{not this.party.trip.highSeason}}
-                @tone="laser"
-                @onClick={{fn this.party.setTrip (hash highSeason=false)}}
+              <ToggleButton
+                @isSelected={{not this.party.trip.highSeason}}
+                @color="success"
+                @onChange={{fn this.party.setTrip (hash highSeason=false)}}
                 data-test-season="low"
-              >❄️ {{t "trip.lowSeason"}}</Chip>
-              <Chip
-                @pressed={{this.party.trip.highSeason}}
-                @tone="laser"
-                @onClick={{fn this.party.setTrip (hash highSeason=true)}}
+              >❄️ {{t "trip.lowSeason"}}</ToggleButton>
+              <ToggleButton
+                @isSelected={{this.party.trip.highSeason}}
+                @color="success"
+                @onChange={{fn this.party.setTrip (hash highSeason=true)}}
                 data-test-season="high"
-              >🔥 {{t "trip.highSeason"}}</Chip>
+              >🔥 {{t "trip.highSeason"}}</ToggleButton>
             </div>
             <p class="mt-1.5 text-xs text-white/60">{{t
                 "trip.highSeasonDates"
@@ -110,15 +112,15 @@ export default class TripPanel extends Component {
               }}</p>
             {{#if (eq this.party.trip.days 1)}}
               <div class="mt-2">
-                <Chip
-                  @pressed={{this.party.trip.saturday}}
-                  @tone="laser"
-                  @onClick={{fn
+                <ToggleButton
+                  @isSelected={{this.party.trip.saturday}}
+                  @color="success"
+                  @onChange={{fn
                     this.party.setTrip
                     (hash saturday=(not this.party.trip.saturday))
                   }}
                   data-test-saturday
-                >📅 {{t "trip.saturday"}}</Chip>
+                >📅 {{t "trip.saturday"}}</ToggleButton>
               </div>
             {{/if}}
           </div>
@@ -128,24 +130,24 @@ export default class TripPanel extends Component {
                 "trip.extras"
               }}</h3>
             <div class="flex flex-wrap gap-1.5">
-              <Chip
-                @pressed={{this.party.trip.residents}}
-                @tone="gold"
-                @onClick={{fn
+              <ToggleButton
+                @isSelected={{this.party.trip.residents}}
+                @color="warning"
+                @onChange={{fn
                   this.party.setTrip
                   (hash residents=(not this.party.trip.residents))
                 }}
                 data-test-residents
-              >🏡 {{t "trip.residents"}}</Chip>
-              <Chip
-                @pressed={{this.party.trip.advanceSale}}
-                @tone="gold"
-                @onClick={{fn
+              >🏡 {{t "trip.residents"}}</ToggleButton>
+              <ToggleButton
+                @isSelected={{this.party.trip.advanceSale}}
+                @color="warning"
+                @onChange={{fn
                   this.party.setTrip
                   (hash advanceSale=(not this.party.trip.advanceSale))
                 }}
                 data-test-advance
-              >⏰ {{t "trip.advanceSale" date=this.advanceDate}}</Chip>
+              >⏰ {{t "trip.advanceSale" date=this.advanceDate}}</ToggleButton>
             </div>
           </div>
         </div>
@@ -161,13 +163,13 @@ export default class TripPanel extends Component {
               aria-label={{t "trip.cardForAll"}}
             >
               {{#each this.cards as |card|}}
-                <Chip
-                  @pressed={{eq this.allCard card}}
-                  @tone="gold"
-                  @onClick={{fn this.party.setCardForAll card}}
+                <ToggleButton
+                  @isSelected={{eq this.allCard card}}
+                  @color="warning"
+                  @onChange={{fn this.party.setCardForAll card}}
                   data-test-card-all={{card}}
                 ><span aria-hidden="true">{{icon card}}</span>
-                  {{t (concat "card." card)}}</Chip>
+                  {{t (concat "card." card)}}</ToggleButton>
               {{/each}}
             </div>
           </div>

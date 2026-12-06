@@ -1,10 +1,10 @@
 import Component from '@glimmer/component';
 import { concat, fn, hash } from '@ember/helper';
-import { on } from '@ember/modifier';
 import { service } from '@ember/service';
 import { t } from 'ember-intl';
 
-import Chip from './chip.gts';
+import { Accordion, CloseButton, Input, ToggleButton } from 'frontile';
+
 import { ACTIVITY_ICON, AGE_ICON, CARD_ICON } from './labels.ts';
 import { ACTIVITIES, AGE_BANDS, CARDS } from '../pricing/types.ts';
 
@@ -33,11 +33,15 @@ export default class PersonEditor extends Component<{
     );
   }
 
-  rename = (event: Event) => {
-    this.party.update(this.args.person.id, {
-      name: (event.target as HTMLInputElement).value,
-    });
+  rename = (name: string) => {
+    this.party.update(this.args.person.id, { name });
   };
+
+  get cardTitle() {
+    const { card } = this.args.person;
+
+    return `${this.intl.t('person.card')}: ${CARD_ICON[card]} ${this.intl.t(`card.${card}`)}`;
+  }
 
   <template>
     <li
@@ -49,26 +53,21 @@ export default class PersonEditor extends Component<{
           class="grid size-11 shrink-0 place-items-center rounded-full border border-pink/60 bg-night-950 text-2xl glow-pink"
           aria-hidden="true"
         >{{icon AGE_ICON @person.age}}</span>
-        <label class="min-w-0 flex-1">
-          <span class="sr-only">{{t "person.name"}}</span>
-          <input
-            type="text"
-            value={{@person.name}}
+        <div class="min-w-0 flex-1">
+          <Input
+            @value={{@person.name}}
+            @onInput={{this.rename}}
+            aria-label={{t "person.name"}}
             placeholder={{this.placeholder}}
             maxlength="24"
             autocomplete="off"
-            class="w-full border-b border-dashed border-white/25 bg-transparent py-1 font-heading text-base font-semibold tracking-wide text-white placeholder:text-white/70 focus:border-cyan focus:outline-none"
-            {{on "input" this.rename}}
           />
-        </label>
-        <button
-          type="button"
-          class="grid size-9 shrink-0 cursor-pointer place-items-center rounded-full text-white/50 transition hover:bg-blood/20 hover:text-blood focus-visible:outline-2 focus-visible:outline-blood"
-          title={{t "person.remove"}}
-          aria-label={{t "person.remove"}}
+        </div>
+        <CloseButton
+          @title={{t "person.remove"}}
+          @onPress={{fn this.party.remove @person.id}}
           data-test-remove
-          {{on "click" (fn this.party.remove @person.id)}}
-        >✕</button>
+        />
       </div>
 
       <div class="space-y-3">
@@ -78,14 +77,14 @@ export default class PersonEditor extends Component<{
           class="flex flex-wrap gap-1.5"
         >
           {{#each this.ages as |age|}}
-            <Chip
-              @pressed={{eq @person.age age}}
-              @tone="cyan"
-              @onClick={{fn this.party.update @person.id (hash age=age)}}
+            <ToggleButton
+              @isSelected={{eq @person.age age}}
+              @color="secondary"
+              @onChange={{fn this.party.update @person.id (hash age=age)}}
               data-test-age={{age}}
             >
               {{t (concat "age." age ".band")}}
-            </Chip>
+            </ToggleButton>
           {{/each}}
         </div>
 
@@ -95,50 +94,42 @@ export default class PersonEditor extends Component<{
           class="flex flex-wrap gap-1.5"
         >
           {{#each this.activities as |activity|}}
-            <Chip
-              @pressed={{includes @person.activities activity}}
-              @onClick={{fn this.party.toggleActivity @person.id activity}}
+            <ToggleButton
+              @isSelected={{includes @person.activities activity}}
+              @color="primary"
+              @onChange={{fn this.party.toggleActivity @person.id activity}}
               data-test-activity={{activity}}
             >
               <span aria-hidden="true">{{icon ACTIVITY_ICON activity}}</span>
               {{t (concat "activity." activity ".label")}}
-            </Chip>
+            </ToggleButton>
           {{/each}}
         </div>
 
         {{#if (eq @person.age "infant")}}
           <p class="text-xs text-laser/90">{{t "person.infantFree"}}</p>
         {{else}}
-          <details class="group/card">
-            <summary
-              class="flex cursor-pointer list-none items-center gap-2 text-xs text-white/60 hover:text-white [&::-webkit-details-marker]:hidden"
-            >
-              <span
-                class="transition group-open/card:rotate-90 rtl:-scale-x-100"
-                aria-hidden="true"
-              >▸</span>
-              {{t "person.card"}}:
-              <strong class="text-gold">{{icon CARD_ICON @person.card}}
-                {{t (concat "card." @person.card)}}</strong>
-            </summary>
-            <div
-              class="mt-2 flex flex-wrap gap-1.5"
-              role="group"
-              aria-label={{t "person.card"}}
-            >
-              {{#each this.cards as |card|}}
-                <Chip
-                  @pressed={{eq @person.card card}}
-                  @tone="gold"
-                  @onClick={{fn this.party.setCard @person.id card}}
-                  data-test-card={{card}}
-                >
-                  <span aria-hidden="true">{{icon CARD_ICON card}}</span>
-                  {{t (concat "card." card)}}
-                </Chip>
-              {{/each}}
-            </div>
-          </details>
+          <Accordion @variant="ghost" @size="sm" as |a|>
+            <a.Item @title={{this.cardTitle}} data-test-card-toggle>
+              <div
+                class="mt-2 flex flex-wrap gap-1.5"
+                role="group"
+                aria-label={{t "person.card"}}
+              >
+                {{#each this.cards as |card|}}
+                  <ToggleButton
+                    @isSelected={{eq @person.card card}}
+                    @color="warning"
+                    @onChange={{fn this.party.setCard @person.id card}}
+                    data-test-card={{card}}
+                  >
+                    <span aria-hidden="true">{{icon CARD_ICON card}}</span>
+                    {{t (concat "card." card)}}
+                  </ToggleButton>
+                {{/each}}
+              </div>
+            </a.Item>
+          </Accordion>
         {{/if}}
       </div>
     </li>

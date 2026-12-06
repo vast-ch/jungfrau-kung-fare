@@ -1,4 +1,5 @@
 import './styles/app.css';
+import './theme.ts';
 import '@warp-drive/ember/install';
 
 import EmberApp from 'ember-strict-application-resolver';

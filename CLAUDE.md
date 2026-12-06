@@ -62,6 +62,16 @@ the layout.
 - Components are `.gts`, styled with Tailwind classes on the elements.
   `app/styles/app.css` is only the theme tokens, fonts, `@utility`s
   (chrome, glow, synth sun and grid, scanlines) and reduced motion.
+- Controls are stock [Frontile](https://frontile.dev) components
+  (`ToggleButton`, `Button`, `CloseButton`, `Input`, `NativeSelect`,
+  `Accordion`). Never pass them `@class`/`@classes` or a `class`: their
+  look is configuration. Colours (primary pink, secondary cyan, success
+  laser green, warning gold, danger red) and surfaces live in
+  `frontile.config.mjs`; per-component styles in `app/theme.ts` with
+  `registerCustomStyles`. Write Tailwind classes there in full, as
+  literal strings: Tailwind can't see classes built at runtime.
+- Toggles stay see-through: a pressed one is a tint of its colour with a
+  glow, never a solid fill.
 - Service actions that templates pass with `fn` are arrow functions.
 - `data-test-*` attributes are the hooks for the tests; keep them.
 - The party service writes the URL with `syncUrl()`, not `save()`: the

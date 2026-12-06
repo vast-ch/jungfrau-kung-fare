@@ -6,6 +6,10 @@
   to `main` tests, builds and publishes to GitHub Pages.
 - **Fixed:** typing a person's name no longer loses the focus after the
   first letter.
+- **Frontile controls:** the toggles, buttons, name field, language picker
+  and the fold-out details are now [Frontile](https://frontile.dev)
+  components, with the same neon look set once in the theme. Keyboard and
+  screen reader behaviour comes with them.
 
 ## v0.1.0 - 2026-12-07
 

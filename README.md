@@ -77,6 +77,9 @@ native speaker check them before relying on them.
   moved to the strict resolver (`ember-strict-application-resolver`): no
   classic build, no `ember-cli-build.js`
 - [Vite](https://vite.dev) 8 with [Embroider](https://github.com/embroider-build/embroider)
+- [Frontile](https://frontile.dev) 0.18 for the controls (toggles, buttons,
+  input, select, accordion), themed in `frontile.config.mjs` (colours) and
+  `app/theme.ts` (component styles)
 - [Tailwind CSS](https://tailwindcss.com) 4, configured in `app/styles/app.css`
 - [ember-intl](https://ember-intl.github.io/ember-intl/) 9, translations in
   `translations/<code>.json`

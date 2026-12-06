@@ -1,8 +1,8 @@
 import Component from '@glimmer/component';
 import { concat, fn } from '@ember/helper';
-import { on } from '@ember/modifier';
 import { service } from '@ember/service';
 import { t } from 'ember-intl';
+import { Button } from 'frontile';
 
 import Panel from './panel.gts';
 import PersonEditor from './person-editor.gts';
@@ -25,12 +25,13 @@ export default class PartyBuilder extends Component {
       <:aside>
         <div class="flex flex-wrap gap-1.5 text-xs">
           {{#each this.presets as |preset|}}
-            <button
-              type="button"
-              class="cursor-pointer rounded-md border border-white/15 px-2 py-1 text-white/70 uppercase transition hover:border-gold hover:text-gold"
+            <Button
+              @variant="outline"
+              @color="warning"
+              @size="xs"
+              @onPress={{fn this.party.preset preset}}
               data-test-preset={{preset}}
-              {{on "click" (fn this.party.preset preset)}}
-            >{{t (concat "party.preset." preset)}}</button>
+            >{{t (concat "party.preset." preset)}}</Button>
           {{/each}}
         </div>
       </:aside>
@@ -49,20 +50,22 @@ export default class PartyBuilder extends Component {
 
         <div class="mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4">
           {{#each this.ages as |age|}}
-            <button
-              type="button"
-              class="group/add flex min-h-14 cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-pink/50 bg-pink/5 px-2 py-2 text-center transition hover:border-pink hover:bg-pink/15 hover:glow-pink focus-visible:outline-2 focus-visible:outline-cyan active:scale-95"
+            <Button
+              @variant="soft"
+              @color="primary"
+              @onPress={{fn this.party.add age undefined}}
               data-test-add={{age}}
-              {{on "click" (fn this.party.add age undefined)}}
             >
-              <span class="text-sm font-bold text-pink-soft">
-                <span aria-hidden="true">+ {{icon age}}</span>
-                {{t (concat "age." age ".add")}}
+              <span class="flex flex-col items-center">
+                <span>
+                  <span aria-hidden="true">+ {{icon age}}</span>
+                  {{t (concat "age." age ".add")}}
+                </span>
+                <span class="text-xs font-normal opacity-75">{{t
+                    (concat "age." age ".band")
+                  }}</span>
               </span>
-              <span class="text-xs text-white/60">{{t
-                  (concat "age." age ".band")
-                }}</span>
-            </button>
+            </Button>
           {{/each}}
         </div>
       </:default>

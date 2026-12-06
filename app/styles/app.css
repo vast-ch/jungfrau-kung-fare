@@ -1,8 +1,16 @@
 @import "tailwindcss";
+@import "@frontile/theme";
 @import "@fontsource/monoton";
-@import "@fontsource-variable/orbitron";
 @import "@fontsource/vt323";
+@import "@fontsource-variable/orbitron";
 @import "@fontsource-variable/space-grotesk";
+
+/* Frontile's colours: frontile.config.mjs */
+@plugin "../../frontile.config.mjs";
+
+/* Tailwind skips node_modules: Frontile's component classes live there */
+@source "../../node_modules/frontile";
+@source "../../node_modules/@frontile";
 
 /*
  * 1985 called, it wants its price list back. Neon on a night sky, a chrome
@@ -31,6 +39,12 @@
     "Noto Sans Devanagari", "Noto Sans Arabic", "Hiragino Sans",
     "Apple SD Gothic Neo", "PingFang SC", "Microsoft YaHei", sans-serif;
   --font-led: "VT323", ui-monospace, monospace;
+
+  /* Frontile's type roles and corners */
+  --font-body: var(--font-sans);
+  --font-label: var(--font-sans);
+  --font-header: var(--font-sans);
+  --radius: 10px;
   --animate-grid: grid-scroll 1.6s linear infinite;
   --animate-flicker: flicker 6s linear infinite;
 

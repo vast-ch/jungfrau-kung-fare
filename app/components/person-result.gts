@@ -2,6 +2,7 @@ import Component from '@glimmer/component';
 import { concat } from '@ember/helper';
 import { service } from '@ember/service';
 import { t } from 'ember-intl';
+import { Accordion } from 'frontile';
 
 import Money from './money.gts';
 import { ACTIVITY_ICON, AGE_ICON } from './labels.ts';
@@ -137,52 +138,43 @@ export default class PersonResultCard extends Component<{
         {{/if}}
 
         {{#if this.others.length}}
-          <details class="group/others mt-2 text-xs">
-            <summary
-              class="cursor-pointer list-none text-white/60 hover:text-white [&::-webkit-details-marker]:hidden"
+          <Accordion @variant="ghost" @size="sm" as |a|>
+            <a.Item
+              @title={{t "result.others" count=this.others.length}}
+              data-test-others
             >
-              <span
-                class="inline-block transition group-open/others:rotate-90 rtl:-scale-x-100"
-                aria-hidden="true"
-              >▸</span>
-              {{t "result.others" count=this.others.length}}
-            </summary>
-            <ul class="mt-1.5 space-y-1">
-              {{#each this.others as |other|}}
-                <li
-                  class="flex items-baseline justify-between gap-2 rounded bg-white/5 px-2 py-1"
-                  data-test-other={{other.id}}
-                >
-                  <span class="text-white/80">{{this.optionLabel other}}</span>
-                  <span class="whitespace-nowrap text-blood">
-                    +<Money
-                      @amount={{minus other.total @result.chosen.total}}
-                      @approx={{isEstimate other}}
-                    />
-                  </span>
-                </li>
-              {{/each}}
-            </ul>
-          </details>
+              <ul class="mt-1.5 space-y-1">
+                {{#each this.others as |other|}}
+                  <li
+                    class="flex items-baseline justify-between gap-2 rounded bg-white/5 px-2 py-1"
+                    data-test-other={{other.id}}
+                  >
+                    <span class="text-white/80">{{this.optionLabel
+                        other
+                      }}</span>
+                    <span class="whitespace-nowrap text-blood">
+                      +<Money
+                        @amount={{minus other.total @result.chosen.total}}
+                        @approx={{isEstimate other}}
+                      />
+                    </span>
+                  </li>
+                {{/each}}
+              </ul>
+            </a.Item>
+          </Accordion>
         {{/if}}
 
         {{#if @result.chosen.terms.length}}
-          <details class="group/terms mt-1 text-xs">
-            <summary
-              class="cursor-pointer list-none text-white/60 hover:text-white [&::-webkit-details-marker]:hidden"
-            >
-              <span
-                class="inline-block transition group-open/terms:rotate-90 rtl:-scale-x-100"
-                aria-hidden="true"
-              >▸</span>
-              {{t "result.terms"}}
-            </summary>
-            <ul class="mt-1.5 list-disc space-y-1 ps-5 text-white/75">
-              {{#each @result.chosen.terms as |term|}}
-                <li>{{t (concat "terms." term)}}</li>
-              {{/each}}
-            </ul>
-          </details>
+          <Accordion @variant="ghost" @size="sm" as |a|>
+            <a.Item @title={{t "result.terms"}} data-test-terms>
+              <ul class="mt-1.5 list-disc space-y-1 ps-5 text-white/75">
+                {{#each @result.chosen.terms as |term|}}
+                  <li>{{t (concat "terms." term)}}</li>
+                {{/each}}
+              </ul>
+            </a.Item>
+          </Accordion>
         {{/if}}
         {{#if this.url}}
           <a
