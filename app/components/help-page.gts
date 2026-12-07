@@ -103,6 +103,9 @@ export default class HelpPage extends Component {
               data-test-research
             >{{t "app.sources"}} ↗</a>
           </p>
+          <p class="font-semibold text-gold" data-test-disclaimer>
+            {{t "app.footer"}}
+          </p>
           <p>
             {{t "help.data.languages"}}
             <a

@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## v0.4.1 - 2026-12-07
+
+- **A shorter footer:** just the note that we're not affiliated with the
+  Jungfraubahnen. The research and GitHub links are on the help page,
+  which now says it too.
+
 ## v0.4.0 - 2026-12-07
 
 - **Help page** (the **?** at the top): why we built Jungfrau Kung Fare,

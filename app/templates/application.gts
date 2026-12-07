@@ -58,21 +58,6 @@ import { LinkTo } from '@ember/routing';
       class="mx-auto max-w-7xl px-4 pb-36 text-center text-xs text-white/60 lg:pb-10"
     >
       <p>{{t "app.footer"}}</p>
-      <p class="mt-1">
-        <a
-          class="text-cyan underline decoration-dotted underline-offset-2 hover:text-cyan-soft"
-          href="https://adventuring-misa.pudr.com/2026-12-05-jungfrau-ski-pass-locals-2026-27"
-          target="_blank"
-          rel="noopener noreferrer"
-        >{{t "app.sources"}} ↗</a>
-        ·
-        <a
-          class="text-cyan underline decoration-dotted underline-offset-2 hover:text-cyan-soft"
-          href="https://github.com/vast-ch/jungfrau-kung-fare"
-          target="_blank"
-          rel="noopener noreferrer"
-        >GitHub ↗</a>
-      </p>
     </footer>
   </div>
 </template>

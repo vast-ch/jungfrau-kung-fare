@@ -1,6 +1,6 @@
 {
   "name": "jungfrau-kung-fare",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "private": true,
   "description": "Jungfrau Kung Fare: karate-chops the Jungfrau Region pass prices into one clear answer per person.",
   "repository": "github:vast-ch/jungfrau-kung-fare",

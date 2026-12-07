@@ -17,6 +17,9 @@ module('Acceptance | help', function (hooks) {
       .includesText('Where the numbers come from');
     assert.dom('[data-test-help-data] a[href*="jungfrau.ch"]').exists();
     assert.dom('[data-test-research]').exists();
+    assert
+      .dom('[data-test-disclaimer]')
+      .includesText('Not affiliated with the Jungfraubahnen');
 
     await click('[data-test-back]');
     assert.dom('[data-test-person]').exists({ count: 1 });
