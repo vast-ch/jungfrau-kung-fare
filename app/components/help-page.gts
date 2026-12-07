@@ -25,7 +25,7 @@ const LINKS = [
     words: 'help.links.discord',
     icon: '💬',
     name: 'Discord',
-    url: 'https://discord.gg/PGZgkmnVf',
+    url: 'https://discord.gg/hX7AUEACKv',
   },
   {
     id: 'vast',

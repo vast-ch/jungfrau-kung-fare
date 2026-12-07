@@ -39,7 +39,7 @@ skis for free. [Try it](https://vast-ch.github.io/jungfrau-kung-fare/?who=A-S.A-
 
 The **?** at the top opens the help page (`/help`): why it's built, where
 the numbers come from, and links to this repository, our
-[Discord](https://discord.gg/PGZgkmnVf) and [vast.ch](https://vast.ch).
+[Discord](https://discord.gg/hX7AUEACKv) and [vast.ch](https://vast.ch).
 
 The whole party is in the URL (`?who=A-SJ-h.C-L&trip=3.a`), so a result can
 be shared or bookmarked.
