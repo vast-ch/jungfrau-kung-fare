@@ -31,7 +31,7 @@ const FAMILY = 'who=A-S.A-HJ-h.C-L.I-S&trip=3.a&names=Mum,Dad,Mia,Leo';
 const SHOTS = [
   { lang: 'en', scrollTo: null },
   { lang: 'en', scrollTo: '#scoreboard', above: 12 },
-  { lang: 'ja', scrollTo: '[data-test-days]', above: 40 },
+  { lang: 'en', scrollTo: '[data-test-days]', above: 40 },
 ];
 
 // A phone, and the status bar at its top that the notch sits in

@@ -15,7 +15,7 @@ For now it covers **winter 2026/27**. Summer and later seasons are planned.
 
 ## Screenshots
 
-![Three phones on a neon night sky showing Jungfrau Kung Fare: who's coming, the bill with its savings hints, and the trip options in Japanese](docs/screenshots.jpg)
+![Three phones on a neon night sky showing Jungfrau Kung Fare: who's coming, the bill with its savings hints, and the trip options](docs/screenshots.jpg)
 
 A family of four for three days: Mum skis, Dad hikes and goes up the
 Jungfraujoch with his Half Fare card, Mia sledges, and Leo (under 6)
