@@ -3,10 +3,7 @@ import { t } from 'ember-intl';
 
 import Backdrop from '../components/backdrop.gts';
 import LanguagePicker from '../components/language-picker.gts';
-import MobileBar from '../components/mobile-bar.gts';
-import PartyBuilder from '../components/party-builder.gts';
-import Scoreboard from '../components/scoreboard.gts';
-import TripPanel from '../components/trip-panel.gts';
+import { LinkTo } from '@ember/routing';
 
 <template>
   {{pageTitle "Jungfrau Kung Fare"}}
@@ -21,7 +18,15 @@ import TripPanel from '../components/trip-panel.gts';
         >
           {{t "app.season"}}
         </p>
-        <LanguagePicker />
+        <div class="flex items-center gap-2">
+          <LinkTo
+            @route="help"
+            class="flex h-8 min-w-8 items-center justify-center gap-1 rounded-full border border-cyan/50 bg-night-950/70 px-2.5 text-sm font-semibold whitespace-nowrap text-cyan hover:border-cyan hover:bg-cyan/15"
+            aria-label={{t "help.link"}}
+            data-test-help-link
+          >?<span class="hidden sm:inline">{{t "help.link"}}</span></LinkTo>
+          <LanguagePicker />
+        </div>
       </div>
       <div class="mt-6 text-center">
         <h1 dir="ltr">
@@ -47,19 +52,7 @@ import TripPanel from '../components/trip-panel.gts';
       </div>
     </header>
 
-    <main
-      class="mx-auto grid max-w-7xl gap-6 px-4 pb-32 lg:grid-cols-[minmax(0,1fr)_minmax(22rem,28rem)] lg:pb-16"
-    >
-      <div class="space-y-6">
-        <PartyBuilder />
-        <TripPanel />
-      </div>
-      <aside
-        class="lg:sticky lg:top-4 lg:max-h-[calc(100vh-2rem)] lg:self-start lg:overflow-y-auto lg:rounded-2xl"
-      >
-        <Scoreboard />
-      </aside>
-    </main>
+    {{outlet}}
 
     <footer
       class="mx-auto max-w-7xl px-4 pb-36 text-center text-xs text-white/60 lg:pb-10"
@@ -72,11 +65,14 @@ import TripPanel from '../components/trip-panel.gts';
           target="_blank"
           rel="noopener noreferrer"
         >{{t "app.sources"}} ↗</a>
+        ·
+        <a
+          class="text-cyan underline decoration-dotted underline-offset-2 hover:text-cyan-soft"
+          href="https://github.com/vast-ch/jungfrau-kung-fare"
+          target="_blank"
+          rel="noopener noreferrer"
+        >GitHub ↗</a>
       </p>
     </footer>
-
-    <MobileBar />
   </div>
-
-  {{outlet}}
 </template>

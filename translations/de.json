@@ -156,5 +156,29 @@
     "noBussalp": "Die Busse auf Bussalp, Waldspitz und Grosse Scheidegg sind nicht inbegriffen.",
     "boats": "Auch Züge, Bahnen und Schiffe auf Thuner- und Brienzersee.",
     "jochKidsFree": "Kinder unter 16 fahren mit dem Anschlussticket gratis aufs Jungfraujoch."
+  },
+  "help": {
+    "link": "Hilfe",
+    "back": "Zurück zum Rechner",
+    "why": {
+      "title": "Warum es das gibt",
+      "problem": "Die Jungfrau Region verkauft ein Dutzend Winterpässe, jeder mit eigenen Altersstufen, Tagesstufen, Saisons, Ermässigungskarten, Zusätzen und Kleingedrucktem. Den günstigsten für eine ganze Familie herauszufinden kostet einen Abend mit den Preislisten, und man irrt sich leicht.",
+      "answer": "Kung Fare erledigt das mit ein paar Klicks: Sag, wer kommt und was alle vorhaben, und du erfährst, was du kaufen sollst, warum und was es kostet, pro Person und für alle zusammen. Dazu zeigt es, was du sparst, wenn du eine Sache änderst.",
+      "free": "Es ist kostenlos, ohne Werbung und ohne Konto. Deine Gruppe steht nur im Link der Seite, so kannst du sie teilen oder als Lesezeichen speichern."
+    },
+    "data": {
+      "title": "Woher die Zahlen kommen",
+      "official": "Die offiziellen Preislisten und Seiten der Jungfraubahnen und des AlpsPass für den Winter 2026/27, geprüft am 5. Dezember 2026:",
+      "confidence": "Bei jedem Preis steht, wie sicher wir sind. Die meisten sind von den Jungfraubahnen veröffentlicht. ❓ markiert einen Preis, der nicht online steht, nur im gedruckten Flyer und an der Kasse (das Saisonabo für Einheimische). ≈ markiert eine Schätzung: Der Preis für diesen Winter ist noch nicht veröffentlicht (Jungfrau Travel Pass und Jungfraujoch-Ticket).",
+      "research": "Alles verglichen, mit jeder Quelle, in einem Blogbeitrag:",
+      "languages": "Die Sprachen sind die der Gäste, die am häufigsten in Interlaken übernachten. Die Übersetzungen hat eine KI gemacht: Sag uns, wenn etwas seltsam klingt. Quelle:",
+      "hotelNights": "Interlaken Tourismus, Logiernächte nach Herkunftsland, 2025"
+    },
+    "links": {
+      "title": "Code und Kontakt",
+      "github": "Der Code, Open Source. Melde einen Fehler oder schlag eine Idee vor.",
+      "discord": "Fragen und Ideen: Komm vorbei und sprich mit uns.",
+      "vast": "Die Leute, die es gebaut haben."
+    }
   }
 }

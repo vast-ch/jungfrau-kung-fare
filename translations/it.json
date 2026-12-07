@@ -156,5 +156,29 @@
     "noBussalp": "I bus per Bussalp, Waldspitz e Grosse Scheidegg non sono inclusi.",
     "boats": "Anche treni, impianti e battelli sui laghi di Thun e di Brienz.",
     "jochKidsFree": "I minori di 16 anni salgono gratis allo Jungfraujoch con il biglietto di collegamento."
+  },
+  "help": {
+    "link": "Aiuto",
+    "back": "Torna al calcolatore",
+    "why": {
+      "title": "Perché l'abbiamo fatto",
+      "problem": "La Jungfrau Region vende una dozzina di abbonamenti invernali, ognuno con le sue fasce d'età, scaglioni di giorni, stagioni, carte di sconto, aggiunte e clausole. Trovare il più conveniente per tutta la famiglia richiede una serata con i listini, ed è facile sbagliare.",
+      "answer": "Kung Fare lo fa in pochi clic: dite chi viene e cosa vuole fare ciascuno, e vi dice cosa comprare, perché e quanto costa, per persona e in totale. Mostra anche quanto risparmiereste cambiando una sola cosa.",
+      "free": "È gratuito, senza pubblicità e senza account. Il vostro gruppo resta solo nel link della pagina, così potete condividerlo o salvarlo nei preferiti."
+    },
+    "data": {
+      "title": "Da dove vengono i numeri",
+      "official": "I listini e le pagine ufficiali delle Jungfraubahnen e dell'AlpsPass per l'inverno 2026/27, controllati il 5 dicembre 2026:",
+      "confidence": "Ogni prezzo indica quanto ne siamo sicuri. Quasi tutti sono pubblicati dalle Jungfraubahnen. ❓ indica un prezzo non pubblicato online, solo sul volantino stampato e alla cassa (l'abbonamento stagionale per residenti). ≈ indica una stima: il prezzo di quest'inverno non è ancora pubblicato (il Jungfrau Travel Pass e il biglietto per lo Jungfraujoch).",
+      "research": "Tutto messo a confronto, con ogni fonte, in un articolo del blog:",
+      "languages": "Le lingue sono quelle degli ospiti che pernottano di più a Interlaken. Le traduzioni sono state fatte con l'IA: diteci se qualcosa suona strano. Fonte:",
+      "hotelNights": "Interlaken Tourismus, pernottamenti alberghieri per paese, 2025"
+    },
+    "links": {
+      "title": "Codice e contatti",
+      "github": "Il codice, open source. Segnalate un errore o proponete un'idea.",
+      "discord": "Domande e idee: venite a parlarne con noi.",
+      "vast": "Le persone che l'hanno fatto."
+    }
   }
 }

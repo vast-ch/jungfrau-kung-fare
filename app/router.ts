@@ -7,6 +7,9 @@ export default class Router extends EmberRouter {
   rootURL = config.rootURL;
 }
 
-// One page: the party builder and the scoreboard. The state lives in the
-// URL's query string (app/services/party.ts), so a result can be shared.
-Router.map(function () {});
+// The calculator (index): the party builder and the scoreboard. Its state
+// lives in the URL's query string (app/services/party.ts), so a result can
+// be shared. /help: why it's built, the data sources, the links.
+Router.map(function () {
+  this.route('help');
+});

@@ -37,6 +37,10 @@ skis for free. [Try it](https://vast-ch.github.io/jungfrau-kung-fare/?who=A-S.A-
    their extra cost, the small print, and a link to the official page.
    **Kung-fu moves** list the biggest possible savings.
 
+The **?** at the top opens the help page (`/help`): why it's built, where
+the numbers come from, and links to this repository, our
+[Discord](https://discord.gg/PGZgkmnVf) and [vast.ch](https://vast.ch).
+
 The whole party is in the URL (`?who=A-SJ-h.C-L&trip=3.a`), so a result can
 be shared or bookmarked.
 
@@ -143,6 +147,7 @@ app/pricing/share.ts        the party in a URL and back
 app/pricing/seasons/        one file per season: products, prices, sources
 app/services/party.ts       the form's state, synced to the URL
 app/services/locale.ts      the language, <html lang dir>
+app/templates/              index (the calculator) and help, in application's frame
 app/components/             the UI, one .gts each
 translations/               en.json is the reference, the others follow it
 tests/pricing/              Node tests: engine, URL, translations

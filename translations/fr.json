@@ -156,5 +156,29 @@
     "noBussalp": "Les bus de la Bussalp, du Waldspitz et de la Grosse Scheidegg ne sont pas inclus.",
     "boats": "Aussi les trains, remontées et bateaux des lacs de Thoune et de Brienz.",
     "jochKidsFree": "Les moins de 16 ans montent gratuitement au Jungfraujoch avec le billet de raccordement."
+  },
+  "help": {
+    "link": "Aide",
+    "back": "Retour au calculateur",
+    "why": {
+      "title": "Pourquoi nous l'avons fait",
+      "problem": "La Jungfrau Region vend une douzaine de forfaits d'hiver, chacun avec ses tranches d'âge, ses paliers de jours, ses saisons, ses cartes de réduction, ses options et ses petits caractères. Trouver le moins cher pour toute une famille prend une soirée avec les grilles de prix, et l'erreur est facile.",
+      "answer": "Kung Fare le fait en quelques clics : dites qui vient et ce que chacun veut faire, et il vous dit quoi acheter, pourquoi et combien ça coûte, par personne et pour tous. Il montre aussi ce que vous économiseriez en changeant une seule chose.",
+      "free": "C'est gratuit, sans publicité et sans compte. Votre groupe n'est gardé que dans le lien de la page : vous pouvez le partager ou l'ajouter à vos favoris."
+    },
+    "data": {
+      "title": "D'où viennent les chiffres",
+      "official": "Les grilles de prix et pages officielles des Jungfraubahnen et de l'AlpsPass pour l'hiver 2026/27, vérifiées le 5 décembre 2026 :",
+      "confidence": "Chaque prix indique notre degré de certitude. La plupart sont publiés par les Jungfraubahnen. ❓ marque un prix qui n'est pas publié en ligne, seulement sur le dépliant imprimé et au guichet (l'abonnement de saison des résidents). ≈ marque une estimation : le prix de cet hiver n'est pas encore publié (le Jungfrau Travel Pass et le billet pour le Jungfraujoch).",
+      "research": "Tout est comparé, avec chaque source, dans un article de blog :",
+      "languages": "Les langues sont celles des hôtes qui séjournent le plus à Interlaken. Les traductions ont été faites par une IA : dites-nous si quelque chose sonne faux. Source :",
+      "hotelNights": "Interlaken Tourismus, nuitées hôtelières par pays, 2025"
+    },
+    "links": {
+      "title": "Code et contact",
+      "github": "Le code, open source. Signalez un bug ou proposez une idée.",
+      "discord": "Questions et idées : venez discuter avec nous.",
+      "vast": "Les personnes qui l'ont fait."
+    }
   }
 }

@@ -156,5 +156,29 @@
     "noBussalp": "The Bussalp, Waldspitz and Grosse Scheidegg buses aren't included.",
     "boats": "Also the trains, lifts and boats on Lake Thun and Lake Brienz.",
     "jochKidsFree": "Kids under 16 ride the Jungfraujoch connecting ticket for free."
+  },
+  "help": {
+    "link": "Help",
+    "back": "Back to the calculator",
+    "why": {
+      "title": "Why we built it",
+      "problem": "The Jungfrau Region sells a dozen winter passes, each with its own age bands, day tiers, seasons, discount cards, add-ons and small print. Working out the cheapest for a whole family takes an evening with the price lists, and it's easy to get wrong.",
+      "answer": "Kung Fare does it in a few clicks: say who's coming and what each of them wants to do, and it tells you what to buy, why, and what it costs, for each person and all together. It also shows what you'd save by changing one thing.",
+      "free": "It's free, with no ads and no account. Your party is kept only in the page's link, so you can share it or bookmark it."
+    },
+    "data": {
+      "title": "Where the numbers come from",
+      "official": "The official price lists and pages of the Jungfraubahnen and the AlpsPass for winter 2026/27, checked on 5 December 2026:",
+      "confidence": "Every price shows how sure we are. Most are published by the Jungfraubahnen. ❓ marks a price that isn't published online, only on the printed flyer and at the ticket counter (the residents' season pass). ≈ marks an estimate: this winter's price isn't published yet (the Jungfrau Travel Pass and the Jungfraujoch ticket).",
+      "research": "All of it compared, with every source, in a blog post:",
+      "languages": "The languages are those of the guests who stay in Interlaken most. The translations were made with AI: tell us if something reads wrong. Source:",
+      "hotelNights": "Interlaken Tourismus, hotel nights by country, 2025"
+    },
+    "links": {
+      "title": "Code and contact",
+      "github": "The code, open source. Report a bug or suggest an idea.",
+      "discord": "Questions and ideas: come and talk to us.",
+      "vast": "The people who made it."
+    }
   }
 }
