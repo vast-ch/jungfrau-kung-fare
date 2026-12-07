@@ -1,0 +1,184 @@
+{
+  "app": {
+    "season": "Zima 2026/27",
+    "tagline": "Cios karate w cennik Jungfrau",
+    "intro": "Powiedz nam, kto jedzie i co chce robić. Rozplączemy karnety regionu Jungfrau i powiemy, co kupić, dlaczego i ile to kosztuje.",
+    "language": "Język",
+    "footer": "Nie jesteśmy powiązani z Jungfraubahnen. Ceny podajemy najlepiej, jak potrafimy, na podstawie opublikowanych cenników.",
+    "sources": "Analiza, z której pochodzą liczby"
+  },
+  "party": {
+    "title": "Kto jedzie?",
+    "empty": "Jeszcze nikt. Dodaj kogoś poniżej albo wybierz gotową grupę.",
+    "preset": {
+      "solo": "Solo",
+      "couple": "Para",
+      "family": "Rodzina"
+    }
+  },
+  "age": {
+    "adult": {
+      "band": "20+",
+      "add": "Dorosły",
+      "name": "Dorosły {n}"
+    },
+    "youth": {
+      "band": "16-19",
+      "add": "Nastolatek",
+      "name": "Nastolatek {n}"
+    },
+    "child": {
+      "band": "6-15",
+      "add": "Dziecko",
+      "name": "Dziecko {n}"
+    },
+    "infant": {
+      "band": "0-5",
+      "add": "Maluch",
+      "name": "Maluch {n}"
+    }
+  },
+  "person": {
+    "name": "Imię",
+    "remove": "Usuń",
+    "age": "Wiek",
+    "wants": "Chce",
+    "card": "Karta podróżna",
+    "infantFree": "Dzieci poniżej 6 lat jeżdżą koleją, na nartach i na sankach za darmo. Bilet niepotrzebny."
+  },
+  "activity": {
+    "ski": {
+      "label": "Narty"
+    },
+    "sledge": {
+      "label": "Sanki"
+    },
+    "hike": {
+      "label": "Zimowa wędrówka"
+    },
+    "joch": {
+      "label": "Jungfraujoch"
+    },
+    "alps": {
+      "label": "Inne ośrodki narciarskie"
+    }
+  },
+  "card": {
+    "none": "Brak",
+    "halfFare": "Half Fare",
+    "ga": "GA",
+    "stp": "Swiss Travel Pass",
+    "summerPass": "Unlimited Summer Pass 2026"
+  },
+  "trip": {
+    "title": "Na jak długo i kiedy?",
+    "days": "Dni w górach",
+    "season": "Cały sezon",
+    "nDays": "{count, plural, one {# dzień} few {# dni} many {# dni} other {# dnia}}",
+    "when": "Kiedy",
+    "lowSeason": "Niski sezon",
+    "highSeason": "Wysoki sezon",
+    "highSeasonDates": "Wysoki sezon: {dates}. Przy karnetach dziennych weekendy liczą się jako wysoki sezon.",
+    "saturday": "To sobota",
+    "extras": "Co zmienia cenę",
+    "residents": "Mieszkamy w regionie (Einheimischen-Ausweis)",
+    "advanceSale": "Zakup do {date, date, ::dMMMM}",
+    "cardForAll": "Karta podróżna dla wszystkich"
+  },
+  "result": {
+    "title": "Rachunek",
+    "summary": "{people, plural, =0 {nikt} one {# osoba} few {# osoby} many {# osób} other {# osoby}}, {days, plural, =0 {cały sezon} one {# dzień} few {# dni} many {# dni} other {# dnia}}",
+    "taggingAlong": "Tylko towarzyszy",
+    "others": "{count, plural, one {# inny sposób} few {# inne sposoby} many {# innych sposobów} other {# innego sposobu}}",
+    "terms": "Drobny druk",
+    "officialPage": "Oficjalna strona",
+    "impossible": "Żaden karnet nie obejmuje tego wszystkiego.",
+    "blocked": "Niemożliwe podczas tego wyjazdu:",
+    "noCombo": "Każde życzenie osobno da się spełnić, ale żaden pojedynczy karnet nie obejmuje wszystkich. Zrezygnuj z jednego albo zmień liczbę dni.",
+    "someImpossible": "Czyichś życzeń nie da się kupić jako jednego karnetu: patrz niżej.",
+    "share": "Udostępnij tę ofertę",
+    "copied": "Link skopiowany!",
+    "reset": "Zacznij od nowa",
+    "see": "Zobacz",
+    "disclaimer": "≈ oznacza szacunek: oficjalna cena nie została jeszcze opublikowana. Przed zakupem sprawdź oficjalną stronę."
+  },
+  "item": {
+    "topTicket": "Jungfraujoch Top Ticket",
+    "jochTicket": "Bilet na Jungfraujoch, bez karnetu",
+    "infant": "Za darmo, poniżej 6 lat",
+    "nothing": "Nic do kupienia"
+  },
+  "why": {
+    "highSeason": "wysoki sezon",
+    "reduced": "zniżka z twoją kartą podróżną",
+    "advanceSale": "cena w przedsprzedaży",
+    "biggerTier": "dłuższy karnet wychodzi tu taniej",
+    "infantFree": "poniżej 6 lat: za darmo",
+    "jochIncluded": "Jungfraujoch w cenie",
+    "kidsFree": "dzieci za darmo z tym karnetem",
+    "saturdayPayer": "płaci za darmową sobotę dzieci",
+    "saturdayFree": "w sobotę za darmo z płacącym dorosłym"
+  },
+  "confidence": {
+    "confirmed": "Potwierdzone",
+    "unconfirmed": "❓ Niepotwierdzone: nieopublikowane online, z drukowanej ulotki i z kasy.",
+    "estimate": "≈ Szacunek: oficjalna cena na tę zimę nie została jeszcze opublikowana."
+  },
+  "hint": {
+    "title": "Ciosy kung-fu, żeby zaoszczędzić",
+    "dropActivity": "{name} pomija {activity}: oszczędzasz {saving}",
+    "dropActivityAll": "Wszyscy pomijają {activity}: oszczędzasz {saving}",
+    "advanceSale": "Kup do {date, date, ::dMMMM}: oszczędzasz {saving}",
+    "lowSeason": "Przyjedź poza wysokim sezonem: oszczędzasz {saving}",
+    "saturday": "Wybierz sobotę, dzieci jeżdżą za darmo: oszczędzasz {saving}",
+    "halfFare": "{name} z kartą Half Fare: oszczędzasz {saving} (sama karta kosztuje osobno)"
+  },
+  "terms": {
+    "photo": "Imienny i nieprzenoszalny, ze zdjęciem.",
+    "residentsCard": "Tylko z Einheimischen-Ausweis, kartą mieszkańca z twojej gminy (Gemeinde), ok. CHF 10, odnawianą co roku.",
+    "residentsCounter": "Nie do kupienia online: zapytaj w kasie Jungfraubahnen, np. w Hotelu Metropole w Interlaken lub na dworcu Interlaken Ost.",
+    "residentsUnpublished": "Cena nie jest nigdzie opublikowana online; pochodzi z drukowanej ulotki Jungfraubahnen.",
+    "alpsResorts": "Obejmuje też Adelboden-Lenk, Aletsch Arena i Engelberg-Titlis, plus 3 dni w każdym z 7 ośrodków partnerskich.",
+    "alpsAnnual": "Ważny cały rok, także latem.",
+    "noRefundWeather": "Bez zwrotu za złą pogodę, za mało śniegu czy zamknięte wyciągi.",
+    "highSeasonAdults": "Ceny wysokiego sezonu dotyczą tylko dorosłych; nastolatki i dzieci płacą przez całą zimę cenę normalną.",
+    "schilthornUphill": "Karnety 1- i 2-dniowe są ważne na Schilthorn tylko w górę; reszta za dopłatą.",
+    "swissPassCard": "Kupiony online trafia na twoją kartę SwissPass albo na KeyCard odbieraną na miejscu.",
+    "cancelDayBefore": "Bezpłatna rezygnacja do 23:59 dnia przed pierwszym dniem.",
+    "noSkiing": "Bez nart: z karnetem saneczkowym lub turystycznym nie wjedziesz na stoki.",
+    "bussalp2Days": "Autobus na Bussalp dopiero od karnetu 2-dniowego.",
+    "noFamilyCard": "Junior i Children's Co-Travelcard oraz Swiss Family Card nie są ważne.",
+    "nightRun": "Nieważny po 18:45 na nocnym torze saneczkowym (jest zniżkowy bilet wieczorny).",
+    "noCommuting": "Tylko rekreacyjnie: nie na dojazdy do pracy czy szkoły (nadużycie kosztuje CHF 200).",
+    "showCard": "Przy cenie ze zniżką miej w pociągu kartę Half Fare, GA lub Summer Pass.",
+    "familyCardOk": "Junior i Children's Co-Travelcard oraz Swiss Family Card są z nim ważne.",
+    "travelPricesOld": "Ceny opublikowane tylko do 12.12.2026; cena zimowa może się różnić.",
+    "noBussalp": "Autobusy na Bussalp, Waldspitz i Grosse Scheidegg nie są wliczone.",
+    "boats": "Także pociągi, wyciągi i statki na jeziorach Thun i Brienz.",
+    "jochKidsFree": "Dzieci poniżej 16 lat jadą z biletem łączonym na Jungfraujoch za darmo."
+  },
+  "help": {
+    "link": "Pomoc",
+    "back": "Wróć do kalkulatora",
+    "why": {
+      "title": "Dlaczego to zrobiliśmy",
+      "problem": "Region Jungfrau sprzedaje kilkanaście karnetów zimowych, każdy z własnymi grupami wiekowymi, progami dni, sezonami, kartami zniżkowymi, dodatkami i drobnym drukiem. Znalezienie najtańszego dla całej rodziny zajmuje wieczór z cennikami i łatwo się pomylić.",
+      "answer": "Kung Fare robi to w kilka kliknięć: powiedz, kto jedzie i co kto chce robić, a dowiesz się, co kupić, dlaczego i ile to kosztuje, dla każdej osoby i razem. Pokazuje też, ile zaoszczędzisz, zmieniając jedną rzecz.",
+      "free": "Jest za darmo, bez reklam i bez konta. Twoja grupa jest zapisana tylko w linku strony, więc możesz ją udostępnić albo dodać do zakładek."
+    },
+    "data": {
+      "title": "Skąd są liczby",
+      "official": "Oficjalne cenniki i strony Jungfraubahnen i AlpsPass na zimę 2026/27, sprawdzone 5 grudnia 2026:",
+      "confidence": "Przy każdej cenie widać, jak bardzo jesteśmy jej pewni. Większość publikują Jungfraubahnen. ❓ oznacza cenę, której nie opublikowano online, tylko na drukowanej ulotce i w kasie (karnet sezonowy dla mieszkańców). ≈ oznacza szacunek: cena na tę zimę nie została jeszcze opublikowana (Jungfrau Travel Pass i bilet na Jungfraujoch).",
+      "research": "Wszystko porównane, z każdym źródłem, we wpisie na blogu:",
+      "languages": "Języki to te, którymi mówią goście najczęściej nocujący w Interlaken. Tłumaczenia przygotowała AI: daj nam znać, jeśli coś brzmi dziwnie. Źródło:",
+      "hotelNights": "Interlaken Tourismus, noclegi hotelowe według krajów, 2025"
+    },
+    "links": {
+      "title": "Kod i kontakt",
+      "github": "Kod, open source. Zgłoś błąd albo zaproponuj pomysł.",
+      "discord": "Pytania i pomysły: przyjdź z nami porozmawiać.",
+      "vast": "Ludzie, którzy to zrobili."
+    }
+  }
+}

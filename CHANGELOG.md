@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## v0.5.0 - 2026-12-07
+
+- **Two more languages:** Čeština and Polski.
+
 ## v0.4.1 - 2026-12-07
 
 - **A shorter footer:** just the note that we're not affiliated with the

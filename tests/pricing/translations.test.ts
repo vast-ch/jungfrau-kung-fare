@@ -80,8 +80,10 @@ test('the browser language picks ours', () => {
   assert.equal(pickLocale(['zh-Hans-CN']), 'zh-cn');
   assert.equal(pickLocale(['zh-TW']), 'zh-cn');
   assert.equal(pickLocale(['ar-AE']), 'ar');
-  assert.equal(pickLocale(['cs', 'fr-FR']), 'fr');
-  assert.equal(pickLocale(['cs']), 'en');
+  assert.equal(pickLocale(['cs-CZ']), 'cs');
+  assert.equal(pickLocale(['pl-PL', 'en']), 'pl');
+  assert.equal(pickLocale(['sv', 'fr-FR']), 'fr');
+  assert.equal(pickLocale(['sv']), 'en');
   assert.equal(pickLocale([]), 'en');
 });
 

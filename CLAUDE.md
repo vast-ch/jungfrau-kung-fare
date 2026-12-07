@@ -47,9 +47,10 @@ the layout.
 
 - `translations/en.json` is the reference. Every other file has exactly its
   keys, valid ICU, and the same placeholders: `pnpm test:pricing` checks it.
-  Add a word to all nine files at once.
+  Add a word to all eleven files at once.
 - Plurals follow each language's rules (Arabic: one/two/few/many/other;
-  Japanese, Korean, Chinese: other only).
+  Czech and Polish: one/few/many/other; Japanese, Korean, Chinese: other
+  only).
 - Arabic is right to left: use logical Tailwind classes (`ms-`, `ps-`,
   `start-`, `text-start`, `border-s`), never `ml-`/`left-`, and
   `rtl:` for arrows.

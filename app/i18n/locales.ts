@@ -1,5 +1,6 @@
 // The languages of the site: the four of Switzerland, and those of the guests
-// who sleep in Interlaken most (README, "Languages"). Each one is a file in
+// who sleep in Interlaken most (README, "Languages"), then Czech and
+// Polish. Each one is a file in
 // translations/, its code the file's name.
 
 export interface Locale {
@@ -21,6 +22,8 @@ export const LOCALES: Locale[] = [
   { code: 'hi', name: 'हिन्दी', flag: '🇮🇳', dir: 'ltr' },
   { code: 'ar', name: 'العربية', flag: '🇸🇦', dir: 'rtl' },
   { code: 'ja', name: '日本語', flag: '🇯🇵', dir: 'ltr' },
+  { code: 'cs', name: 'Čeština', flag: '🇨🇿', dir: 'ltr' },
+  { code: 'pl', name: 'Polski', flag: '🇵🇱', dir: 'ltr' },
 ];
 
 export const DEFAULT_LOCALE = 'en';

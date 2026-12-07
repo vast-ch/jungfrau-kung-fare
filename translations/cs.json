@@ -1,0 +1,184 @@
+{
+  "app": {
+    "season": "Zima 2026/27",
+    "tagline": "Karate úder na ceník Jungfrau",
+    "intro": "Řekněte nám, kdo jede a co chce dělat. Rozmotáme permanentky regionu Jungfrau a řekneme vám, co koupit, proč a kolik to stojí.",
+    "language": "Jazyk",
+    "footer": "Nejsme spojeni s Jungfraubahnen. Ceny uvádíme podle svého nejlepšího vědomí ze zveřejněných ceníků.",
+    "sources": "Rešerše, ze které čísla vycházejí"
+  },
+  "party": {
+    "title": "Kdo jede?",
+    "empty": "Zatím nikdo. Přidejte někoho níže, nebo vyberte připravenou skupinu.",
+    "preset": {
+      "solo": "Sólo",
+      "couple": "Pár",
+      "family": "Rodina"
+    }
+  },
+  "age": {
+    "adult": {
+      "band": "20+",
+      "add": "Dospělý",
+      "name": "Dospělý {n}"
+    },
+    "youth": {
+      "band": "16-19",
+      "add": "Teenager",
+      "name": "Teenager {n}"
+    },
+    "child": {
+      "band": "6-15",
+      "add": "Dítě",
+      "name": "Dítě {n}"
+    },
+    "infant": {
+      "band": "0-5",
+      "add": "Prcek",
+      "name": "Prcek {n}"
+    }
+  },
+  "person": {
+    "name": "Jméno",
+    "remove": "Odebrat",
+    "age": "Věk",
+    "wants": "Chce",
+    "card": "Cestovní karta",
+    "infantFree": "Děti do 6 let jezdí, lyžují a sáňkují zdarma. Lístek nepotřebují."
+  },
+  "activity": {
+    "ski": {
+      "label": "Lyže"
+    },
+    "sledge": {
+      "label": "Sáně"
+    },
+    "hike": {
+      "label": "Zimní túra"
+    },
+    "joch": {
+      "label": "Jungfraujoch"
+    },
+    "alps": {
+      "label": "Jiná lyžařská střediska"
+    }
+  },
+  "card": {
+    "none": "Žádná",
+    "halfFare": "Half Fare",
+    "ga": "GA",
+    "stp": "Swiss Travel Pass",
+    "summerPass": "Unlimited Summer Pass 2026"
+  },
+  "trip": {
+    "title": "Jak dlouho a kdy?",
+    "days": "Dny na horách",
+    "season": "Celá sezóna",
+    "nDays": "{count, plural, one {# den} few {# dny} many {# dne} other {# dní}}",
+    "when": "Kdy",
+    "lowSeason": "Mimo hlavní sezónu",
+    "highSeason": "Hlavní sezóna",
+    "highSeasonDates": "Hlavní sezóna: {dates}. U denních permanentek se víkendy počítají jako hlavní sezóna.",
+    "saturday": "Je sobota",
+    "extras": "Co mění cenu",
+    "residents": "Bydlíme v regionu (Einheimischen-Ausweis)",
+    "advanceSale": "Nákup do {date, date, ::dMMMM}",
+    "cardForAll": "Cestovní karta pro všechny"
+  },
+  "result": {
+    "title": "Účet",
+    "summary": "{people, plural, =0 {nikdo} one {# osoba} few {# osoby} many {# osoby} other {# osob}}, {days, plural, =0 {celá sezóna} one {# den} few {# dny} many {# dne} other {# dní}}",
+    "taggingAlong": "Jede jen s námi",
+    "others": "{count, plural, one {# další možnost} few {# další možnosti} many {# další možnosti} other {# dalších možností}}",
+    "terms": "Drobné písmo",
+    "officialPage": "Oficiální stránka",
+    "impossible": "Tohle všechno nepokryje žádná permanentka.",
+    "blocked": "Na tomto výletě nejde:",
+    "noCombo": "Každé přání samo o sobě jde, ale žádná jediná permanentka nepokryje všechna. Jedno vynechte, nebo změňte počet dní.",
+    "someImpossible": "Přání někoho nejdou koupit jako jedna permanentka: viz níže.",
+    "share": "Sdílet tuhle nabídku",
+    "copied": "Odkaz zkopírován!",
+    "reset": "Začít znovu",
+    "see": "Zobrazit",
+    "disclaimer": "≈ označuje odhad: oficiální cena zatím není zveřejněná. Před nákupem si ověřte oficiální stránku."
+  },
+  "item": {
+    "topTicket": "Jungfraujoch Top Ticket",
+    "jochTicket": "Lístek na Jungfraujoch, bez permanentky",
+    "infant": "Zdarma, do 6 let",
+    "nothing": "Nic ke koupi"
+  },
+  "why": {
+    "highSeason": "hlavní sezóna",
+    "reduced": "sleva s vaší cestovní kartou",
+    "advanceSale": "cena v předprodeji",
+    "biggerTier": "delší permanentka tu vyjde levněji",
+    "infantFree": "do 6 let: zdarma",
+    "jochIncluded": "Jungfraujoch v ceně",
+    "kidsFree": "s touto permanentkou děti zdarma",
+    "saturdayPayer": "platí za sobotu zdarma pro děti",
+    "saturdayFree": "v sobotu zdarma s platícím dospělým"
+  },
+  "confidence": {
+    "confirmed": "Potvrzeno",
+    "unconfirmed": "❓ Nepotvrzeno: není zveřejněno online, je z tištěného letáku a od pokladny.",
+    "estimate": "≈ Odhad: oficiální cena na tuto zimu zatím není zveřejněná."
+  },
+  "hint": {
+    "title": "Kung-fu triky, jak ušetřit",
+    "dropActivity": "{name} vynechá {activity}: ušetříte {saving}",
+    "dropActivityAll": "Všichni vynechají {activity}: ušetříte {saving}",
+    "advanceSale": "Kupte do {date, date, ::dMMMM}: ušetříte {saving}",
+    "lowSeason": "Přijeďte mimo hlavní sezónu: ušetříte {saving}",
+    "saturday": "Jeďte v sobotu, děti lyžují zdarma: ušetříte {saving}",
+    "halfFare": "{name} s kartou Half Fare: ušetříte {saving} (karta samotná stojí zvlášť)"
+  },
+  "terms": {
+    "photo": "Osobní a nepřenosná, s fotografií.",
+    "residentsCard": "Jen s Einheimischen-Ausweis, kartou místního obyvatele od vaší obce (Gemeinde), asi CHF 10, obnovuje se každý rok.",
+    "residentsCounter": "Neprodává se online: zeptejte se na pokladně Jungfraubahnen, např. v Hotelu Metropole v Interlakenu nebo na nádraží Interlaken Ost.",
+    "residentsUnpublished": "Cena není nikde zveřejněná online; je z tištěného letáku Jungfraubahnen.",
+    "alpsResorts": "Platí i v Adelboden-Lenk, Aletsch Arena a Engelberg-Titlis, plus 3 dny v každém ze 7 partnerských středisek.",
+    "alpsAnnual": "Platí celý rok, včetně léta.",
+    "noRefundWeather": "Peníze se nevracejí kvůli špatnému počasí, nedostatku sněhu ani zavřeným lanovkám.",
+    "highSeasonAdults": "Ceny hlavní sezóny platí jen pro dospělé; teenageři a děti platí celou zimu běžnou cenu.",
+    "schilthornUphill": "Permanentky na 1 a 2 dny platí na Schilthorn jen nahoru; zbytek se doplácí.",
+    "swissPassCard": "Při nákupu online se nahraje na vaši kartu SwissPass nebo na KeyCard, kterou si vyzvednete na místě.",
+    "cancelDayBefore": "Zrušení zdarma do 23:59 den před prvním dnem.",
+    "noSkiing": "Bez lyžování: se sáňkařskou nebo turistickou permanentkou se na sjezdovky nedostanete.",
+    "bussalp2Days": "Autobus na Bussalp až od permanentky na 2 dny.",
+    "noFamilyCard": "Junior a Children's Co-Travelcard ani Swiss Family Card neplatí.",
+    "nightRun": "Neplatí po 18:45 na noční sáňkařskou dráhu (je na ni zlevněný večerní lístek).",
+    "noCommuting": "Jen pro volný čas: ne na cestu do práce nebo do školy (zneužití stojí CHF 200).",
+    "showCard": "Se sníženou cenou mějte ve vlaku u sebe kartu Half Fare, GA nebo Summer Pass.",
+    "familyCardOk": "Junior a Children's Co-Travelcard a Swiss Family Card s ní platí.",
+    "travelPricesOld": "Ceny jsou zveřejněné jen do 12.12.2026; zimní cena se může lišit.",
+    "noBussalp": "Autobusy na Bussalp, Waldspitz a Grosse Scheidegg nejsou v ceně.",
+    "boats": "Také vlaky, lanovky a lodě na Thunském a Brienzském jezeře.",
+    "jochKidsFree": "Děti do 16 let jedou s navazující jízdenkou na Jungfraujoch zdarma."
+  },
+  "help": {
+    "link": "Nápověda",
+    "back": "Zpět na kalkulačku",
+    "why": {
+      "title": "Proč jsme to udělali",
+      "problem": "Region Jungfrau prodává tucet zimních permanentek, každou s vlastními věkovými kategoriemi, počty dní, sezónami, slevovými kartami, doplňky a drobným písmem. Najít tu nejlevnější pro celou rodinu zabere večer s ceníky a snadno se splete.",
+      "answer": "Kung Fare to zvládne na pár kliknutí: řekněte, kdo jede a co chce kdo dělat, a dozvíte se, co koupit, proč a kolik to stojí, za každého zvlášť i dohromady. Ukáže také, kolik ušetříte, když změníte jednu věc.",
+      "free": "Je to zdarma, bez reklam a bez účtu. Vaše skupina je uložená jen v odkazu stránky, takže ji můžete sdílet nebo si ji uložit do záložek."
+    },
+    "data": {
+      "title": "Odkud jsou čísla",
+      "official": "Oficiální ceníky a stránky Jungfraubahnen a AlpsPass na zimu 2026/27, ověřené 5. prosince 2026:",
+      "confidence": "U každé ceny je vidět, jak si jí jsme jistí. Většinu zveřejňují Jungfraubahnen. ❓ označuje cenu, která není zveřejněná online, jen na tištěném letáku a u pokladny (sezónní permanentka pro místní). ≈ označuje odhad: cena na tuto zimu ještě není zveřejněná (Jungfrau Travel Pass a lístek na Jungfraujoch).",
+      "research": "Všechno porovnané, se všemi zdroji, v článku na blogu:",
+      "languages": "Jazyky jsou ty, kterými mluví hosté, kteří v Interlakenu nocují nejčastěji. Překlady vytvořila AI: dejte nám vědět, když něco zní divně. Zdroj:",
+      "hotelNights": "Interlaken Tourismus, přenocování v hotelech podle zemí, 2025"
+    },
+    "links": {
+      "title": "Kód a kontakt",
+      "github": "Kód, open source. Nahlaste chybu nebo navrhněte nápad.",
+      "discord": "Otázky a nápady: přijďte si s námi popovídat.",
+      "vast": "Lidé, kteří to udělali."
+    }
+  }
+}

@@ -80,6 +80,8 @@ stay in Interlaken most. The source for that is
 | Gulf states       | 5.3%                       | العربية, right to left                          |
 | Japan             | 1.3%, +37% in 2026         | 日本語                                          |
 
+Also Čeština and Polski.
+
 The language comes from `?lang=`, else the one picked last time, else the
 browser's. The non-English translations were written by Claude: have a
 native speaker check them before relying on them.
