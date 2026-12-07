@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## v0.4.0 - 2026-12-07
+
 - **Help page** (the **?** at the top): why we built Jungfrau Kung Fare,
   where its numbers come from (with a link to every official price page),
   and links to the code on GitHub, our Discord and vast.ch. The footer
